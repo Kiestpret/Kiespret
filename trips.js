@@ -1,10 +1,10 @@
 // trips.js — Kiespret dataset
 // Automatisch gegenereerd door feed-parser/build-trips.js
-// Laatste update: 2026-12-05
+// Laatste update: 2026-12-06
 //
 // Handmatige trips (TUI/Sunweb): 0
-// Corendon feed-trips: 167 (gecureerd uit 2412)
-// Totaal: 167
+// Corendon feed-trips: 166 (gecureerd uit 2398)
+// Totaal: 166
 //
 // Scope: uitsluitend zonvakanties voor Nederlandse koppels 28–45
 // Curatie: 4+ sterren, rating ≥ 7.5, AMS/EIN, max 8/regio, max 25/land
@@ -124,7 +124,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 946,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -242,7 +242,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1363,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -297,7 +297,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1333,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -357,8 +357,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 890,
-        "_addedAt": "2026-12-05"
+        "prijs": 876,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -413,7 +413,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 610,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -526,7 +526,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1243,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -626,7 +626,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 785,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -689,7 +689,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1304,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -741,7 +741,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 937,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -849,7 +849,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 903,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -907,7 +907,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 809,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -958,7 +958,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 827,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -1024,7 +1024,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 813,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1083,7 +1083,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 920,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1139,8 +1139,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 534,
-        "_addedAt": "2026-12-05"
+        "prijs": 520,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1194,7 +1194,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 833,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1243,7 +1243,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1016,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1349,14 +1349,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 886,
-        "_addedAt": "2026-12-05"
-      },
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "MST",
-        "prijs": 720,
-        "_addedAt": "2026-11-21"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1409,7 +1402,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 929,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1458,7 +1451,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1370,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1514,8 +1507,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 628,
-        "_addedAt": "2026-12-05"
+        "prijs": 614,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1569,7 +1562,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 718,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1625,8 +1618,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1287,
-        "_addedAt": "2026-12-04"
+        "prijs": 1592,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1689,7 +1682,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1263,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1738,14 +1731,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 660,
-        "_addedAt": "2026-12-05"
-      },
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 655,
-        "_addedAt": "2026-11-21"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1799,7 +1785,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 812,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1848,7 +1834,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 557,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "april",
@@ -1905,7 +1891,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 536,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "oktober",
@@ -2129,7 +2115,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 704,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2185,7 +2171,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1803,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2299,7 +2285,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 687,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -2360,7 +2346,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 641,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2482,7 +2468,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 544,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2532,7 +2518,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 640,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2581,7 +2567,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 702,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2642,7 +2628,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 830,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2696,7 +2682,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 641,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2756,7 +2742,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 910,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "april",
@@ -2817,7 +2803,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 961,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2870,7 +2856,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1080,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2925,7 +2911,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 825,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2980,7 +2966,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 753,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3039,7 +3025,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 738,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3100,7 +3086,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 602,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3161,7 +3147,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 778,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3222,7 +3208,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 863,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3277,7 +3263,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1319,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3334,8 +3320,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 897,
-        "_addedAt": "2026-12-05"
+        "prijs": 907,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3388,7 +3374,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 784,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3450,8 +3436,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 656,
-        "_addedAt": "2026-12-05"
+        "prijs": 666,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3563,8 +3549,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 630,
-        "_addedAt": "2026-12-05"
+        "prijs": 633,
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3624,7 +3610,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 716,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3684,7 +3670,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 760,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3753,7 +3739,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 793,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3809,7 +3795,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 902,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -3867,7 +3853,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3918,7 +3904,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 737,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3972,7 +3958,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 802,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4034,7 +4020,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 884,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -4093,7 +4079,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 810,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4145,7 +4131,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 423,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4198,7 +4184,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 948,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4305,7 +4291,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 869,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4357,7 +4343,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 818,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -4414,7 +4400,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 781,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4468,7 +4454,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 895,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4520,7 +4506,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1088,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4675,7 +4661,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 878,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4726,7 +4712,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 752,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4850,8 +4836,8 @@ const trips = [
         "maand": "mei",
         "duur": 4,
         "airport": "AMS",
-        "prijs": 439,
-        "_addedAt": "2026-12-05"
+        "prijs": 448,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4917,7 +4903,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 780,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4971,7 +4957,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 741,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5035,7 +5021,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 844,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5088,7 +5074,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 841,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5138,8 +5124,8 @@ const trips = [
         "maand": "januari",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 575,
-        "_addedAt": "2026-12-05"
+        "prijs": 568,
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "maart",
@@ -5198,7 +5184,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 750,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5249,7 +5235,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 885,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5300,7 +5286,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 729,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5365,7 +5351,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 774,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5471,7 +5457,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1157,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5526,7 +5512,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1012,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5577,7 +5563,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 782,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5630,7 +5616,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 873,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5679,7 +5665,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 798,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5724,7 +5710,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 579,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5776,7 +5762,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 866,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5828,7 +5814,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1009,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5925,14 +5911,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 909,
-        "_addedAt": "2026-12-05"
-      },
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 906,
-        "_addedAt": "2026-11-21"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "maart",
@@ -5992,7 +5971,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1375,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6046,7 +6025,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2229,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6098,7 +6077,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1325,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6154,7 +6133,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1663,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6207,7 +6186,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1499,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6268,7 +6247,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1569,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6325,18 +6304,11 @@ const trips = [
         "_addedAt": "2026-11-26"
       },
       {
-        "maand": "december",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 1498,
-        "_addedAt": "2026-11-21"
-      },
-      {
         "maand": "juni",
         "duur": 6,
         "airport": "AMS",
         "prijs": 1516,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6386,8 +6358,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 756,
-        "_addedAt": "2026-12-05"
+        "prijs": 746,
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "mei",
@@ -6444,7 +6416,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 629,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "september",
@@ -6499,7 +6471,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 813,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6555,7 +6527,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2179,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6605,7 +6577,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 829,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6655,7 +6627,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 962,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6717,7 +6689,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1387,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6768,7 +6740,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 642,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6828,7 +6800,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 817,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6875,14 +6847,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 509,
-        "_addedAt": "2026-12-05"
-      },
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 543,
-        "_addedAt": "2026-11-21"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6939,7 +6904,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 427,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6991,7 +6956,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1093,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7042,7 +7007,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 895,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7098,7 +7063,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 1035,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7149,7 +7114,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 796,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7250,7 +7215,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 839,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7425,7 +7390,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 987,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7476,7 +7441,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1116,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7532,7 +7497,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 945,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7583,7 +7548,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 928,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "mei",
@@ -7699,7 +7664,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 938,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7757,7 +7722,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 898,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7811,70 +7776,11 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1365,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 153
-  },
-  {
-    "id": "corendon-harbor-hotel-casino-curacao-cwhar",
-    "title": "Zonvakantie hotel Willemstad",
-    "destination": "Willemstad, Curaçao",
-    "hotelName": "Harbor Hotel & Casino Curaçao",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig",
-      "actief",
-      "avontuur"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "9u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Willemstad, Curaçao — 9,1/10 reviews",
-    "whyThisTrip": "Handelskade in pastelkleuren, snorkelen bij Tugboat Beach en Blue Curaçao proeven. Caribisch met een Nederlandse twist.",
-    "tripDesc": "4-sterren, gastwaardering 9,1.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi",
-      "wandelen"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,1",
-      "Logies",
-      "Vlucht inbegrepen",
-      "Strand op 100m"
-    ],
-    "description": "Bon bini! Toe aan sunsets & palm trees? In het hart van de historische wijk Otrobanda in Willemstad vind je Harbor Hotel & Casino Curaçao, een modern boutique hotel waar gastvrijheid écht op nummer één staat. Vanuit het hotel wandel je zo het kleurri",
-    "imageUrl": "https://images.corendonresources.com/L1E10542A1W1024H684.jpg?v=251110125736",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 670,
-        "_addedAt": "2026-11-21"
-      },
-      {
-        "maand": "mei",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 887,
-        "_addedAt": "2026-12-05"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 149
   },
   {
     "id": "corendon-fly-go-beatriz-costa-spa-labecf",
@@ -8025,7 +7931,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 324,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8075,60 +7981,62 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 429,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 148
   },
   {
-    "id": "corendon-livingstone-curacao-cwlis",
-    "title": "Zonvakantie hotel Jan Thiel Baai",
-    "destination": "Jan Thiel Baai, Curaçao",
-    "hotelName": "Livingstone Curaçao",
+    "id": "corendon-harbor-hotel-casino-curacao-culinair-curacao-cwhcr",
+    "title": "Zonvakantie hotel Willemstad",
+    "destination": "Willemstad, Curaçao",
+    "hotelName": "Harbor Hotel & Casino Curaçao Culinair Curaçao",
     "sfeer": [
       "comfort",
       "strand",
-      "resort"
+      "rustig",
+      "actief",
+      "avontuur"
     ],
     "aanbieder": "Corendon",
     "boardType": "Logies",
     "vluchtduur": "9u30",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Zonvakantie in Jan Thiel Baai, Curaçao — met spa & wellness",
-    "whyThisTrip": "Koraalstrand, flamingo's bij het zoutmeer en strandtenten op Curaçao. Caribisch ontspannen.",
-    "tripDesc": "4-sterren, gastwaardering 8,6.",
+    "matchReason": "Zonvakantie in Willemstad, Curaçao — 9,1/10 reviews",
+    "whyThisTrip": "Handelskade in pastelkleuren, snorkelen bij Tugboat Beach en Blue Curaçao proeven. Caribisch met een Nederlandse twist.",
+    "tripDesc": "4-sterren, gastwaardering 9,1.",
     "tags": [
       "4-sterren",
       "strand",
       "pool",
       "wellness",
-      "fitness",
       "centraal",
       "snorkelen",
-      "wifi"
+      "wifi",
+      "wandelen"
     ],
     "highlights": [
       "4-sterren accommodatie",
-      "Gastwaardering: 8,6",
+      "Gastwaardering: 9,1",
       "Logies",
       "Vlucht inbegrepen",
-      "Strand op 150m"
+      "Strand op 100m"
     ],
-    "description": "Een accommodatie met zo'n inspirerende naam moet wel iets bijzonders zijn. En dat klopt! Helemáál na de recente renovatie waarbij o.a. de hotelkamers, het zwembad, de lobby en de receptie een complete make-over hebben gekregen! Livingstone Curaçao, o",
-    "imageUrl": "https://images.corendonresources.com/L1E3845A1W1024H684.jpg?v=260408092103",
+    "description": "Bon bini! Toe aan sunsets and palm trees? In het hart van de historische wijk Otrobanda in Willemstad, ligt Harbor Hotel & Casino Curaçao. Een modern ingericht boutique hotel waar gastvrijheid op nummer 1 staat. Op steenworp afstand vind je de talloz",
+    "imageUrl": "https://images.corendonresources.com/L1E13237A1W1024H684.jpg?v=260818113035",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
+        "maand": "mei",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 726,
-        "_addedAt": "2026-11-21"
+        "prijs": 1145,
+        "_addedAt": "2026-12-06"
       }
     ],
-    "prijsPeilDatum": "november 2026",
+    "prijsPeilDatum": "december 2026",
     "_score": 144
   },
   {
@@ -8235,6 +8143,52 @@ const trips = [
     "_score": 143
   },
   {
+    "id": "corendon-the-kontiki-beach-house-cwbeh",
+    "title": "Zonvakantie hotel Mambo Beach",
+    "destination": "Mambo Beach, Curaçao",
+    "hotelName": "The Kontiki Beach House",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "9u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Mambo Beach, Curaçao — 9,0/10 reviews",
+    "whyThisTrip": "Kleurrijke strandtenten, snorkelen en cocktails bij zonsondergang. Het levendigste strand van Curaçao.",
+    "tripDesc": "4-sterren, gastwaardering 9,0.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 9,0",
+      "Logies",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Caribische summer feelings krijg je wel in dit luxe, comfortabele appartementencomplex! Of je nu 's winters of zomers afreist naar dushi Curaçao, een zonnige vakantie zul je hebben. Ga je voor een uitstekende locatie, luxe suites en ruime appartement",
+    "imageUrl": "https://images.corendonresources.com/L1E8971A1W1024H684.jpg?v=251120100352",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "december",
+        "duur": 6,
+        "airport": "AMS",
+        "prijs": 999,
+        "_addedAt": "2026-11-23"
+      }
+    ],
+    "prijsPeilDatum": "november 2026",
+    "_score": 143
+  },
+  {
     "id": "corendon-fly-go-etna-hotel-sletn",
     "title": "Zonvakantie hotel Sicilië",
     "destination": "Sicilië, Italië",
@@ -8275,7 +8229,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 628,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8389,7 +8343,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1180,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8444,7 +8398,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1462,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8505,63 +8459,10 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1190,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
-    "_score": 138
-  },
-  {
-    "id": "corendon-the-kontiki-beach-house-cwbeh",
-    "title": "Zonvakantie hotel Mambo Beach",
-    "destination": "Mambo Beach, Curaçao",
-    "hotelName": "The Kontiki Beach House",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "9u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Mambo Beach, Curaçao — 9,0/10 reviews",
-    "whyThisTrip": "Kleurrijke strandtenten, snorkelen en cocktails bij zonsondergang. Het levendigste strand van Curaçao.",
-    "tripDesc": "4-sterren, gastwaardering 9,0.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,0",
-      "Logies",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Caribische summer feelings krijg je wel in dit luxe, comfortabele appartementencomplex! Of je nu 's winters of zomers afreist naar dushi Curaçao, een zonnige vakantie zul je hebben. Ga je voor een uitstekende locatie, luxe suites en ruime appartement",
-    "imageUrl": "https://images.corendonresources.com/L1E8971A1W1024H684.jpg?v=251120100352",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 1206,
-        "_addedAt": "2026-11-21"
-      },
-      {
-        "maand": "december",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 999,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
     "_score": 138
   },
   {
@@ -8616,7 +8517,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1563,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8662,7 +8563,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1324,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8761,7 +8662,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 681,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8812,7 +8713,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1060,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8862,7 +8763,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 852,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "december",
@@ -8920,6 +8821,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 1909,
         "_addedAt": "2026-12-05"
+      },
+      {
+        "maand": "maart",
+        "duur": 6,
+        "airport": "AMS",
+        "prijs": 1909,
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9021,7 +8929,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 785,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       },
       {
         "maand": "december",
@@ -9084,7 +8992,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 935,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9135,7 +9043,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1189,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9192,7 +9100,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1645,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9242,7 +9150,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1390,
-        "_addedAt": "2026-12-05"
+        "_addedAt": "2026-12-06"
       }
     ],
     "prijsPeilDatum": "december 2026",
