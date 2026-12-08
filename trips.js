@@ -1,71 +1,16 @@
 // trips.js — Kiespret dataset
 // Automatisch gegenereerd door feed-parser/build-trips.js
-// Laatste update: 2026-12-07
+// Laatste update: 2026-12-08
 //
 // Handmatige trips (TUI/Sunweb): 0
-// Corendon feed-trips: 166 (gecureerd uit 2392)
-// Totaal: 166
+// Corendon feed-trips: 162 (gecureerd uit 2375)
+// Totaal: 162
 //
 // Scope: uitsluitend zonvakanties voor Nederlandse koppels 28–45
 // Curatie: 4+ sterren, rating ≥ 7.5, AMS/EIN, max 8/regio, max 25/land
 // Prijs: per persoon inclusief vlucht
 
 const trips = [
-  {
-    "id": "corendon-pickalbatros-blu-spa-resort-huabl",
-    "title": "Adults only resort Hurghada",
-    "destination": "Hurghada, Egypte",
-    "hotelName": "Pickalbatros Blu Spa Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Hurghada-Stad, Egypte — met privéstrand",
-    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 9,3",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Pickalbatros Blu Spa Resort is een stijlvol Only Adult hotel, ideaal voor wie in alle rust wil genieten van een luxe vakantie. Dit gloednieuwe resort ligt direct aan de azuurblauwe Rode Zee en biedt alles voor een ontspannen verblijf. Neem een duik i",
-    "imageUrl": "https://images.corendonresources.com/L1E10434A1W1024H684.jpg?v=251202143107",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 890,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "tripDesc": "in Hurghada-Stad, adults only, all-inclusive, 5-sterren, gastwaardering 9,3.",
-    "_score": 243
-  },
   {
     "id": "corendon-sunrise-holidays-resort-select-husrh",
     "title": "Adults only resort Hurghada",
@@ -116,8 +61,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 746,
-        "_addedAt": "2026-12-04"
+        "prijs": 797,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "juli",
@@ -195,6 +140,62 @@ const trips = [
     "_score": 241
   },
   {
+    "id": "corendon-secrets-sunny-beach-resort-spa-vassb",
+    "title": "Adults only resort Sunny Beach",
+    "destination": "Sunny Beach, Bulgarije",
+    "hotelName": "Secrets Sunny Beach Resort & Spa",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only all-inclusive in Sunny Beach, Bulgarije — direct aan zee",
+    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
+    "tripDesc": "adults only, all-inclusive, 5-sterren, gastwaardering 9,1.",
+    "tags": [
+      "adults-only",
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi",
+      "romantisch"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 9,1",
+      "Ultra All Inclusive",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Secrets Sunny Beach Resort & Spa is een Only Adult hotel en met een perfecte ligging aan het strand kun je achterover leunen en ontspannen terwijl je geniet van het fantastische uitzicht op de Zwarte Zee. Het resort ligt ten noorden van de stad Nesse",
+    "imageUrl": "https://images.corendonresources.com/L1E10792A1W1024H684.jpg?v=250320114500",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 1080,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 241
+  },
+  {
     "id": "corendon-mayia-exclusive-resort-spa-rhmay",
     "title": "Adults only resort Rhodos",
     "destination": "Rhodos, Griekenland",
@@ -242,7 +243,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1363,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -297,7 +298,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1333,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -357,8 +358,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 876,
-        "_addedAt": "2026-12-07"
+        "prijs": 738,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -412,8 +413,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 610,
-        "_addedAt": "2026-12-07"
+        "prijs": 576,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -477,10 +478,10 @@ const trips = [
     "_score": 237
   },
   {
-    "id": "corendon-secrets-sunny-beach-resort-spa-vassb",
-    "title": "Adults only resort Sunny Beach",
-    "destination": "Sunny Beach, Bulgarije",
-    "hotelName": "Secrets Sunny Beach Resort & Spa",
+    "id": "corendon-sunrise-meraki-resort-ssh-shmki",
+    "title": "Adults only resort Sharm el Sheikh",
+    "destination": "Sharm el Sheikh, Egypte",
+    "hotelName": "Sunrise Meraki Resort SSH",
     "sfeer": [
       "allinclusive",
       "comfort",
@@ -488,17 +489,16 @@ const trips = [
       "resort"
     ],
     "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "2u45",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
     "adultsOnly": true,
     "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Sunny Beach, Bulgarije — direct aan zee",
-    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
-    "tripDesc": "adults only, all-inclusive, 5-sterren, gastwaardering 9,1.",
+    "matchReason": "Adults only all-inclusive in Sharks Bay, Egypte — met privéstrand",
+    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
+    "tripDesc": "in Sharks Bay, adults only, all-inclusive, 5-sterren, gastwaardering 8,6.",
     "tags": [
       "adults-only",
       "allinclusive",
-      "ultra-allinclusive",
       "5-sterren",
       "luxe",
       "strand",
@@ -507,30 +507,85 @@ const trips = [
       "fitness",
       "entertainment",
       "centraal",
-      "wifi",
-      "romantisch"
+      "snorkelen",
+      "wifi"
     ],
     "highlights": [
       "5-sterren accommodatie",
-      "Gastwaardering: 9,1",
-      "Ultra All Inclusive",
+      "Gastwaardering: 8,6",
+      "All Inclusive",
       "Adults only",
       "Vlucht inbegrepen"
     ],
-    "description": "Secrets Sunny Beach Resort & Spa is een Only Adult hotel en met een perfecte ligging aan het strand kun je achterover leunen en ontspannen terwijl je geniet van het fantastische uitzicht op de Zwarte Zee. Het resort ligt ten noorden van de stad Nesse",
-    "imageUrl": "https://images.corendonresources.com/L1E10792A1W1024H684.jpg?v=250320114500",
+    "description": "Sunrise Meraki Resort SSH biedt een uniek authentieke bohemienachtige sfeer. Het resort ligt direct aan het strand en bij de wereldberoemde duiklocatie Ras Nasrani in Sharks Bay. Na'ama Bay ligt op ongeveer een kwartiertje rijafstand. Hier vind je ee",
+    "imageUrl": "https://images.corendonresources.com/L1E11423A1W1024H684.jpg?v=261126121722",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "mei",
+        "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1243,
-        "_addedAt": "2026-12-07"
+        "prijs": 1036,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 236
+  },
+  {
+    "id": "corendon-caves-beach-resort-hucav",
+    "title": "Adults only resort Hurghada",
+    "destination": "Hurghada, Egypte",
+    "hotelName": "Caves Beach Resort",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only all-inclusive in Hurghada-Stad, Egypte — met privéstrand",
+    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
+    "tags": [
+      "adults-only",
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,0",
+      "All Inclusive",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Caves Beach Resort in Hurghada biedt een unieke vakantie-ervaring met zijn grotachtige architectuur en design. Dit Only Adults resort is speciaal ontworpen voor gasten die op zoek zijn naar iets bijzonders en onderscheidends. Gelegen aan een privéstr",
+    "imageUrl": "https://images.corendonresources.com/L1E4725A1W1024H684.jpg?v=250320154445",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 794,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Hurghada-Stad, adults only, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
+    "_score": 233
   },
   {
     "id": "corendon-proteas-blu-resort-sspro",
@@ -625,8 +680,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 785,
-        "_addedAt": "2026-12-07"
+        "prijs": 730,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -634,65 +689,61 @@ const trips = [
     "_score": 232
   },
   {
-    "id": "corendon-sunrise-meraki-resort-ssh-shmki",
-    "title": "Adults only resort Sharm el Sheikh",
-    "destination": "Sharm el Sheikh, Egypte",
-    "hotelName": "Sunrise Meraki Resort SSH",
+    "id": "corendon-castelli-hotel-zacth",
+    "title": "Adults only hotel Zakynthos",
+    "destination": "Zakynthos, Griekenland",
+    "hotelName": "Castelli Hotel",
     "sfeer": [
       "allinclusive",
       "comfort",
       "strand",
-      "resort"
+      "rustig"
     ],
     "aanbieder": "Corendon",
     "boardType": "All-inclusive",
-    "vluchtduur": "5u",
+    "vluchtduur": "3u",
     "adultsOnly": true,
     "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Sharks Bay, Egypte — met privéstrand",
-    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
-    "tripDesc": "in Sharks Bay, adults only, all-inclusive, 5-sterren, gastwaardering 8,6.",
+    "matchReason": "Adults only all-inclusive in Agios Sostis, Griekenland — met spa & wellness",
+    "whyThisTrip": "Navagio Beach, schildpadden spotten bij Laganas Bay en boottochtjes naar de Blue Caves. Rustig Ionisch eiland met turquoise baaien.",
     "tags": [
       "adults-only",
       "allinclusive",
-      "5-sterren",
-      "luxe",
+      "4-sterren",
       "strand",
       "pool",
       "wellness",
-      "fitness",
       "entertainment",
-      "centraal",
-      "snorkelen",
       "wifi"
     ],
     "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,6",
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,8",
       "All Inclusive",
       "Adults only",
       "Vlucht inbegrepen"
     ],
-    "description": "Sunrise Meraki Resort SSH biedt een uniek authentieke bohemienachtige sfeer. Het resort ligt direct aan het strand en bij de wereldberoemde duiklocatie Ras Nasrani in Sharks Bay. Na'ama Bay ligt op ongeveer een kwartiertje rijafstand. Hier vind je ee",
-    "imageUrl": "https://images.corendonresources.com/L1E11423A1W1024H684.jpg?v=261126121722",
+    "description": "Wat een bijzonder hotel is dit... Only Adult (minimum leeftijd 16 jaar) en in boutiquestijl, is Castelli Hotel dé perfecte plek om te ontspannen. Het hotel is voorzien van moderne faciliteiten om je verblijf zo aangenaam mogelijk te maken. Op je ligb",
+    "imageUrl": "https://images.corendonresources.com/L1E4150A1W1024H684.jpg?v=251022142413",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
+        "maand": "oktober",
         "duur": 7,
-        "airport": "AMS",
-        "prijs": 1281,
-        "_addedAt": "2026-11-23"
+        "airport": "EIN",
+        "prijs": 780,
+        "_addedAt": "2026-12-08"
       },
       {
-        "maand": "januari",
+        "maand": "september",
         "duur": 7,
-        "airport": "AMS",
-        "prijs": 1304,
-        "_addedAt": "2026-12-07"
+        "airport": "EIN",
+        "prijs": 770,
+        "_addedAt": "2026-12-04"
       }
     ],
     "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Agios Sostis, adults only, all-inclusive, 4-sterren, gastwaardering 8,8.",
     "_score": 231
   },
   {
@@ -740,8 +791,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 937,
-        "_addedAt": "2026-12-07"
+        "prijs": 851,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -802,61 +853,6 @@ const trips = [
     "_score": 229
   },
   {
-    "id": "corendon-caves-beach-resort-hucav",
-    "title": "Adults only resort Hurghada",
-    "destination": "Hurghada, Egypte",
-    "hotelName": "Caves Beach Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Hurghada-Stad, Egypte — met privéstrand",
-    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,0",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Caves Beach Resort in Hurghada biedt een unieke vakantie-ervaring met zijn grotachtige architectuur en design. Dit Only Adults resort is speciaal ontworpen voor gasten die op zoek zijn naar iets bijzonders en onderscheidends. Gelegen aan een privéstr",
-    "imageUrl": "https://images.corendonresources.com/L1E4725A1W1024H684.jpg?v=250320154445",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 903,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Hurghada-Stad, adults only, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
-    "_score": 228
-  },
-  {
     "id": "corendon-esperos-village-blue-rhesv",
     "title": "Adults only resort Rhodos",
     "destination": "Rhodos, Griekenland",
@@ -906,8 +902,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 809,
-        "_addedAt": "2026-12-07"
+        "prijs": 718,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -915,10 +911,10 @@ const trips = [
     "_score": 228
   },
   {
-    "id": "corendon-castelli-hotel-zacth",
-    "title": "Adults only hotel Zakynthos",
-    "destination": "Zakynthos, Griekenland",
-    "hotelName": "Castelli Hotel",
+    "id": "corendon-marina-palace-affiliated-by-melia-vasmp",
+    "title": "Adults only hotel Nessebar",
+    "destination": "Nessebar, Bulgarije",
+    "hotelName": "Marina Palace Affiliated by Melia",
     "sfeer": [
       "allinclusive",
       "comfort",
@@ -927,11 +923,12 @@ const trips = [
     ],
     "aanbieder": "Corendon",
     "boardType": "All-inclusive",
-    "vluchtduur": "3u",
+    "vluchtduur": "2u45",
     "adultsOnly": true,
     "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Agios Sostis, Griekenland — met spa & wellness",
-    "whyThisTrip": "Navagio Beach, schildpadden spotten bij Laganas Bay en boottochtjes naar de Blue Caves. Rustig Ionisch eiland met turquoise baaien.",
+    "matchReason": "Adults only all-inclusive in Nessebar, Bulgarije — met rooftop",
+    "whyThisTrip": "UNESCO-oude stad op een schiereiland, omringd door stranden. Bulgaarse geschiedenis aan de Zwarte Zee.",
+    "tripDesc": "adults only, all-inclusive, 4-sterren, beoordeeld met een 8,3.",
     "tags": [
       "adults-only",
       "allinclusive",
@@ -939,37 +936,31 @@ const trips = [
       "strand",
       "pool",
       "wellness",
+      "fitness",
       "entertainment",
+      "centraal",
       "wifi"
     ],
     "highlights": [
       "4-sterren accommodatie",
-      "Gastwaardering: 8,8",
+      "Gastwaardering: 8,3",
       "All Inclusive",
       "Adults only",
       "Vlucht inbegrepen"
     ],
-    "description": "Wat een bijzonder hotel is dit... Only Adult (minimum leeftijd 16 jaar) en in boutiquestijl, is Castelli Hotel dé perfecte plek om te ontspannen. Het hotel is voorzien van moderne faciliteiten om je verblijf zo aangenaam mogelijk te maken. Op je ligb",
-    "imageUrl": "https://images.corendonresources.com/L1E4150A1W1024H684.jpg?v=251022142413",
+    "description": "Het 4-sterren hotel, Marina Palace Affiliated by Melia is een uitstekende plek voor een onvergetelijke zomervakantie in Bulgarije. Op het dak van het hotel ligt het zwembad en kun je genieten van het prachtige panorama uitzicht!",
+    "imageUrl": "https://images.corendonresources.com/L1E1324A1W1024H684.jpg?v=260604153456",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "oktober",
+        "maand": "mei",
         "duur": 7,
-        "airport": "EIN",
-        "prijs": 827,
-        "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 770,
-        "_addedAt": "2026-12-04"
+        "airport": "AMS",
+        "prijs": 755,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Agios Sostis, adults only, all-inclusive, 4-sterren, gastwaardering 8,8.",
     "_score": 226
   },
   {
@@ -1023,8 +1014,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "MST",
-        "prijs": 813,
-        "_addedAt": "2026-12-07"
+        "prijs": 741,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1082,13 +1073,65 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "MST",
-        "prijs": 920,
-        "_addedAt": "2026-12-07"
+        "prijs": 847,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Kalamaki, adults only, halfpension, 5-sterren, gastwaardering 9,4.",
     "_score": 224
+  },
+  {
+    "id": "corendon-aluasoul-zakynthos-zaplg",
+    "title": "Adults only hotel Zakynthos",
+    "destination": "Zakynthos, Griekenland",
+    "hotelName": "AluaSoul Zakynthos",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "3u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only all-inclusive in Tragaki, Griekenland — met spa & wellness",
+    "whyThisTrip": "Navagio Beach, schildpadden spotten bij Laganas Bay en boottochtjes naar de Blue Caves. Rustig Ionisch eiland met turquoise baaien.",
+    "tripDesc": "in Tragaki, adults only, all-inclusive, 4-sterren, beoordeeld met een 7,9.",
+    "tags": [
+      "adults-only",
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 7,9",
+      "All Inclusive",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "AluaSoul Zakynthos (voorheen Plagos Beach) is een heerlijk viersterren All Inclusive hotel, omgeven door weelderige landschappen, verharde paden en oneindig uitzicht op de Middellandse Zee. Het hotel ligt vlak bij het prachtige Amboula strand en op s",
+    "imageUrl": "https://images.corendonresources.com/L1E9881A1W1024H684.jpg?v=251015181106",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 753,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 223
   },
   {
     "id": "corendon-rhodos-horizon-city-rhhoc",
@@ -1139,65 +1182,12 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 520,
-        "_addedAt": "2026-12-07"
+        "prijs": 484,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Rhodos-Stad, adults only, met ontbijt, 4-sterren, gastwaardering 9,3.",
-    "_score": 221
-  },
-  {
-    "id": "corendon-marina-palace-affiliated-by-melia-vasmp",
-    "title": "Adults only hotel Nessebar",
-    "destination": "Nessebar, Bulgarije",
-    "hotelName": "Marina Palace Affiliated by Melia",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Nessebar, Bulgarije — met rooftop",
-    "whyThisTrip": "UNESCO-oude stad op een schiereiland, omringd door stranden. Bulgaarse geschiedenis aan de Zwarte Zee.",
-    "tripDesc": "adults only, all-inclusive, 4-sterren, beoordeeld met een 8,3.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,3",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Het 4-sterren hotel, Marina Palace Affiliated by Melia is een uitstekende plek voor een onvergetelijke zomervakantie in Bulgarije. Op het dak van het hotel ligt het zwembad en kun je genieten van het prachtige panorama uitzicht!",
-    "imageUrl": "https://images.corendonresources.com/L1E1324A1W1024H684.jpg?v=260604153456",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 833,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 221
   },
   {
@@ -1242,118 +1232,13 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1016,
-        "_addedAt": "2026-12-07"
+        "prijs": 1112,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Pythagorion, adults only, met ontbijt, 5-sterren.",
     "_score": 220
-  },
-  {
-    "id": "corendon-ananea-hurghada-resort-huana",
-    "title": "Adults only resort Hurghada",
-    "destination": "Hurghada, Egypte",
-    "hotelName": "Ananea Hurghada Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Hurghada-Stad, Egypte — met privéstrand",
-    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
-    "tripDesc": "in Hurghada-Stad, adults only, all-inclusive, 5-sterren.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Soms heb je maar één ding nodig op vakantie: rust. Geen glijbanen, geen kinderdisco en geen wekker. Bij Ananea Hurghada Resort draait het juist om ontspannen dagen aan de Rode Zee. Dit adults only hotel heeft een moderne uitstraling en een relaxte sf",
-    "imageUrl": "https://images.corendonresources.com/L1E14444A1W1024H684.jpg?v=260819075651",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 836,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "_score": 220
-  },
-  {
-    "id": "corendon-aluasoul-zakynthos-zaplg",
-    "title": "Adults only hotel Zakynthos",
-    "destination": "Zakynthos, Griekenland",
-    "hotelName": "AluaSoul Zakynthos",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Tragaki, Griekenland — met spa & wellness",
-    "whyThisTrip": "Navagio Beach, schildpadden spotten bij Laganas Bay en boottochtjes naar de Blue Caves. Rustig Ionisch eiland met turquoise baaien.",
-    "tripDesc": "in Tragaki, adults only, all-inclusive, 4-sterren, beoordeeld met een 7,9.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 7,9",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "AluaSoul Zakynthos (voorheen Plagos Beach) is een heerlijk viersterren All Inclusive hotel, omgeven door weelderige landschappen, verharde paden en oneindig uitzicht op de Middellandse Zee. Het hotel ligt vlak bij het prachtige Amboula strand en op s",
-    "imageUrl": "https://images.corendonresources.com/L1E9881A1W1024H684.jpg?v=251015181106",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 886,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 218
   },
   {
     "id": "corendon-aluasoul-sunny-beach-vasls",
@@ -1401,8 +1286,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 929,
-        "_addedAt": "2026-12-07"
+        "prijs": 804,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1450,8 +1335,8 @@ const trips = [
         "maand": "oktober",
         "duur": 8,
         "airport": "AMS",
-        "prijs": 1370,
-        "_addedAt": "2026-12-07"
+        "prijs": 1372,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1507,8 +1392,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "MST",
-        "prijs": 614,
-        "_addedAt": "2026-12-07"
+        "prijs": 578,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1562,7 +1447,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 718,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1618,8 +1503,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1592,
-        "_addedAt": "2026-12-07"
+        "prijs": 1287,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1681,12 +1566,117 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1263,
-        "_addedAt": "2026-12-07"
+        "prijs": 1085,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 215
+  },
+  {
+    "id": "corendon-lindos-village-resort-spa-rhliv",
+    "title": "Adults only resort Rhodos",
+    "destination": "Rhodos, Griekenland",
+    "hotelName": "Lindos Village Resort & Spa",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "rustig",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Halfpension",
+    "vluchtduur": "3u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only in Lindos, Griekenland — met spa & wellness",
+    "whyThisTrip": "Middeleeuwse oude stad, Lindos met zijn acropolis en lange zandstranden aan de oostkust. Cultuur en strand op loopafstand.",
+    "tripDesc": "in Lindos, adults only, halfpension, 5-sterren, beoordeeld met een 8,0.",
+    "tags": [
+      "adults-only",
+      "halfpension",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,0",
+      "Halfpension",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Lindos Village Resort & Spa is gebouwd in gebouwd in Griekse stijl en geeft je echt het ultieme vakantiegevoel. Dit Only Adult resort heeft een rustige ligging en het strand vind je op ongeveer 200 meter. De luxe faciliteiten bestaan onder andere uit",
+    "imageUrl": "https://images.corendonresources.com/L1E8238A1W1024H684.jpg?v=260219080548",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 746,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 215
+  },
+  {
+    "id": "corendon-cookaposs-club-el-gouna-hucoo",
+    "title": "Adults only hotel Hurghada",
+    "destination": "Hurghada, Egypte",
+    "hotelName": "Cook's Club El Gouna",
+    "sfeer": [
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ontbijt",
+    "vluchtduur": "5u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only in El Gouna, Egypte — met spa & wellness",
+    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
+    "tags": [
+      "adults-only",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 9,1",
+      "Logies en ontbijt",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Cook's Club El Gouna is hét Only Adult hotel (16+) voor koppels en vrienden die houden van muziek, gezelligheid en een levendige sfeer. In dit hotel voor alleen volwassenen (16+) ontspan je bij het zwembad terwijl je de hele dag geniet van muzie",
+    "imageUrl": "https://images.corendonresources.com/L1E9663A1W1024H684.jpg?v=220801234813",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 599,
+        "_addedAt": "2026-12-04"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in El Gouna, adults only, met ontbijt, 4-sterren, gastwaardering 9,1.",
+    "_score": 214
   },
   {
     "id": "corendon-the-views-baia-fnfvb",
@@ -1731,7 +1721,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 664,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1785,68 +1775,63 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 812,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 214
   },
   {
-    "id": "corendon-rhodos-horizon-blu-rhkip",
-    "title": "Adults only hotel Rhodos",
-    "destination": "Rhodos, Griekenland",
-    "hotelName": "Rhodos Horizon Blu",
+    "id": "corendon-casa-cook-el-gouna-hucac",
+    "title": "Adults only resort Hurghada",
+    "destination": "Hurghada, Egypte",
+    "hotelName": "Casa Cook El Gouna",
     "sfeer": [
       "comfort",
       "strand",
-      "avontuur"
+      "rustig"
     ],
     "aanbieder": "Corendon",
     "boardType": "Ontbijt",
-    "vluchtduur": "3u",
+    "vluchtduur": "5u",
     "adultsOnly": true,
     "audience": "couples",
-    "matchReason": "Adults only in Rhodos-Stad, Griekenland — met spa & wellness",
-    "whyThisTrip": "Middeleeuwse oude stad, Lindos met zijn acropolis en lange zandstranden aan de oostkust. Cultuur en strand op loopafstand.",
+    "matchReason": "Adults only in El Gouna, Egypte — met privéstrand",
+    "whyThisTrip": "Rode Zee-snorkelen bij Giftun Island, woestijnsafari's en all-inclusive aan een eindeloos zandstrand.",
     "tags": [
       "adults-only",
-      "4-sterren",
+      "5-sterren",
+      "luxe",
       "strand",
       "pool",
       "wellness",
       "fitness",
       "centraal",
+      "snorkelen",
       "wifi"
     ],
     "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,9",
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,3",
       "Logies en ontbijt",
       "Adults only",
       "Vlucht inbegrepen"
     ],
-    "description": "Het Only Adult Rhodos Horizon Blu (voorheen Kipriotis Hotel) heeft een ideale ligging, vlak bij het strand en op loopafstand van Rhodos-Stad. Het aparthotel biedt onder andere een buffetrestaurant, een heerlijk zwembad, een Spa Center en verzorgde ka",
-    "imageUrl": "https://images.corendonresources.com/L1E8997A1W1024H684.jpg?v=220521154746",
+    "description": "Wil je (leren) duiken, (leren) kitesurfen of heerlijk relaxen onder de altijd aangename Egyptische zon? Dan is Casa Cook El Gouna dé perfecte uitvalsbasis voor jou. Dit 5-sterren Only Adult boutique hotel werd in 2019 gebouwd en biedt je luxe in het ",
+    "imageUrl": "https://images.corendonresources.com/L1E9908A1W1024H684.jpg?v=250212112840",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "oktober",
+        "maand": "januari",
         "duur": 7,
-        "airport": "EIN",
-        "prijs": 557,
-        "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "MST",
-        "prijs": 506,
-        "_addedAt": "2026-11-27"
+        "airport": "AMS",
+        "prijs": 899,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Rhodos-Stad, adults only, met ontbijt, 4-sterren, gastwaardering 8,9.",
-    "_score": 212
+    "tripDesc": "in El Gouna, adults only, met ontbijt, 5-sterren, beoordeeld met een 8,3.",
+    "_score": 211
   },
   {
     "id": "corendon-palmera-beach-hotel-spa-krplr",
@@ -1890,8 +1875,8 @@ const trips = [
         "maand": "maart",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 536,
-        "_addedAt": "2026-12-07"
+        "prijs": 495,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "oktober",
@@ -1903,7 +1888,7 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Chersonissos, adults only, met ontbijt, 4-sterren, beoordeeld met een 8,3.",
-    "_score": 206
+    "_score": 211
   },
   {
     "id": "corendon-fly-go-kura-botanica-cwbotf",
@@ -1954,68 +1939,6 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 206
-  },
-  {
-    "id": "corendon-melia-llana-resort-spa-cvmel",
-    "title": "Adults only resort Sal",
-    "destination": "Sal, Kaapverdië",
-    "hotelName": "Melia Llana Resort & SPA",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "6u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Santa Maria, Kaapverdië — met spa & wellness",
-    "whyThisTrip": "Santa Maria strand, zoutpannen van Pedra de Lume en walvissen spotten. Kaapverdische zon het hele jaar door.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,5",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Voor wie toe is aan rust, ruimte en een flinke dosis luxe, is Melia Llana Resort & SPA op het zonovergoten eiland Sal een schot in de roos. Dit stijlvolle vijfsterrenresort richt zich exclusief op volwassenen en ligt direct aan het zandstrand. Geen d",
-    "imageUrl": "https://images.corendonresources.com/L1E13338A1W1024H684.jpg?v=250520082545",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 1116,
-        "_addedAt": "2026-11-23"
-      },
-      {
-        "maand": "december",
-        "duur": 5,
-        "airport": "AMS",
-        "prijs": 790,
-        "_addedAt": "2026-11-30"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "tripDesc": "in Santa Maria, adults only, all-inclusive, 5-sterren, gastwaardering 8,5.",
-    "_score": 205
   },
   {
     "id": "corendon-pickalbatros-sands-hotel-mssan",
@@ -2120,8 +2043,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 720,
-        "_addedAt": "2026-12-07"
+        "prijs": 707,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2171,13 +2094,121 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 704,
-        "_addedAt": "2026-12-07"
+        "prijs": 559,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Oludeniz, all-inclusive, 5-sterren, gastwaardering 9,2.",
     "_score": 196
+  },
+  {
+    "id": "corendon-sunrise-arabian-beach-resort-grand-select-shsab",
+    "title": "All-inclusive resort Sharm el Sheikh",
+    "destination": "Sharm el Sheikh, Egypte",
+    "hotelName": "Sunrise Arabian Beach Resort Grand Select",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Sharks Bay, Egypte — met privéstrand",
+    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
+    "tripDesc": "in Sharks Bay, all-inclusive, 5-sterren, gastwaardering 9,1.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 9,1",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "4 buitenzwembad(en)"
+    ],
+    "description": "Ontdek de geest van de Arabische sfeer in het Sunrise Arabian Beach Resort -Grand Select- en ervaar een plek waar sprankelend blauw water naadloos overgaat in fantastisch zandstrand. Gelegen in Sharks Bay met uitzicht op het populaire eiland Tiran li",
+    "imageUrl": "https://images.corendonresources.com/L1E10330A1W1024H684.jpg?v=261125163938",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 689,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 196
+  },
+  {
+    "id": "corendon-voya-beach-resort-vavoy",
+    "title": "Ultra all-inclusive resort Sveti Vlas",
+    "destination": "Sveti Vlas, Bulgarije",
+    "hotelName": "Voya Beach Resort",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Sveti Vlas, Bulgarije — met spa & wellness",
+    "whyThisTrip": "Modern badplaatsje naast Nessebar, met jachthavens en een rustig strand aan de Zwarte Zee. Luxer dan Sunny Beach.",
+    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 9,5.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 9,5",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 50m"
+    ],
+    "description": "Welkom bij Voya Beach Resort, het luxe 5-sterren Ultra All Inclusive paradijs aan het heerlijke zandstrand van Sveti Vlas. Hier geniet je 24/7 van culinaire hoogtepunten in 5 stijlvolle restaurants en diverse bars. 6-gangendiner? Niks geks. Niet voor",
+    "imageUrl": "https://images.corendonresources.com/L1E10473A1W1024H684.jpg?v=260828145921",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 1071,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 195
   },
   {
     "id": "corendon-ikos-aria-koiko",
@@ -2227,66 +2258,12 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1803,
-        "_addedAt": "2026-12-07"
+        "prijs": 1649,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 195
-  },
-  {
-    "id": "corendon-true-beach-resort-mstru",
-    "title": "All-inclusive resort Marsa Alam",
-    "destination": "Marsa Alam, Egypte",
-    "hotelName": "True Beach Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
-    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
-    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 8,9.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,9",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "True Beach Resort in Egypte is een luxe 5-sterrenhotel dat direct aan een prachtig privéstrand ligt, perfect voor een ontspannen vakantie! Het resort biedt twee ruime buitenzwembaden en een apart kinderzwembad, ideaal voor gezinnen die willen geniete",
-    "imageUrl": "https://images.corendonresources.com/L1E12688A1W1024H684.jpg?v=240708073112",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 565,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "_score": 194
   },
   {
     "id": "corendon-palm-wings-kusadasi-kupaw",
@@ -2334,8 +2311,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 663,
-        "_addedAt": "2026-12-03"
+        "prijs": 664,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "mei",
@@ -2402,8 +2379,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 641,
-        "_addedAt": "2026-12-07"
+        "prijs": 578,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2411,27 +2388,26 @@ const trips = [
     "_score": 193
   },
   {
-    "id": "corendon-pickalbatros-sea-world-resort-huasw",
-    "title": "All-inclusive resort Marsa Alam",
-    "destination": "Marsa Alam, Egypte",
-    "hotelName": "Pickalbatros Sea World Resort",
+    "id": "corendon-mitsis-royal-mare-thalasso-resort-krrma",
+    "title": "Ultra all-inclusive resort Kreta",
+    "destination": "Kreta, Griekenland",
+    "hotelName": "Mitsis Royal Mare & Thalasso Resort",
     "sfeer": [
       "allinclusive",
       "comfort",
       "strand",
-      "rustig",
       "resort"
     ],
     "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
-    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
-    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 8,8.",
+    "matchReason": "Ultra all-inclusive in Anissaras, Griekenland — met privéstrand",
+    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
     "tags": [
       "allinclusive",
+      "ultra-allinclusive",
       "5-sterren",
       "luxe",
       "strand",
@@ -2440,29 +2416,29 @@ const trips = [
       "fitness",
       "entertainment",
       "centraal",
-      "snorkelen",
       "wifi"
     ],
     "highlights": [
       "5-sterren accommodatie",
-      "Gastwaardering: 8,8",
-      "All Inclusive",
+      "Gastwaardering: 8,9",
+      "Ultra All Inclusive",
       "Vlucht inbegrepen",
-      "18 buitenzwembad(en)"
+      "2 buitenzwembad(en)"
     ],
-    "description": "Pickalbatros Sea World Resort ligt op een rustige locatie direct aan het strand en biedt alles voor een ontspannen vakantie. Het resort beschikt over diverse zwembaden, waaronder een aquapark met glijbanen, perfect voor zowel kinderen als volwassenen",
-    "imageUrl": "https://images.corendonresources.com/L1E9367A1W1024H684.jpg?v=251202120542",
+    "description": "Op zoek naar een onbezorgde en ontspannen vakantie? Dan is Mitsis Royal Mare & Thalasso Resort (voorheen Aldemar Royal Mare) de perfecte keuze voor jou. Zo ben je slechts een paar stappen verwijderd van een prachtig strand waar je in alle rust kunt g",
+    "imageUrl": "https://images.corendonresources.com/L1E8788A1W1024H684.jpg?v=261201165727",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
+        "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 584,
-        "_addedAt": "2026-11-23"
+        "prijs": 700,
+        "_addedAt": "2026-12-08"
       }
     ],
-    "prijsPeilDatum": "november 2026",
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Anissaras, all-inclusive, 5-sterren, gastwaardering 8,9.",
     "_score": 193
   },
   {
@@ -2526,6 +2502,13 @@ const trips = [
         "airport": "MST",
         "prijs": 544,
         "_addedAt": "2026-12-07"
+      },
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "RTM",
+        "prijs": 483,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2575,7 +2558,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 640,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2623,8 +2606,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 702,
-        "_addedAt": "2026-12-07"
+        "prijs": 626,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2684,8 +2667,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "RTM",
-        "prijs": 830,
-        "_addedAt": "2026-12-07"
+        "prijs": 655,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2738,8 +2721,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 641,
-        "_addedAt": "2026-12-07"
+        "prijs": 543,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2798,8 +2781,8 @@ const trips = [
         "maand": "maart",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 910,
-        "_addedAt": "2026-12-07"
+        "prijs": 843,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "april",
@@ -2811,6 +2794,176 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Analipsis, all-inclusive, 5-sterren, gastwaardering 9,2.",
+    "_score": 192
+  },
+  {
+    "id": "corendon-sunrise-montemare-resort-grand-select--shmom",
+    "title": "All-inclusive resort Sharm el Sheikh",
+    "destination": "Sharm el Sheikh, Egypte",
+    "hotelName": "Sunrise Montemare Resort -Grand Select-",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Ras Um El Sid, Egypte — met privéstrand",
+    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
+    "tripDesc": "in Ras Um El Sid, all-inclusive, 5-sterren, gastwaardering 8,7.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,7",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 500m"
+    ],
+    "description": "Ervaar een oase van comfort en luxe in het Sunrise Montemare Resort-Grand Select-. Met een spectaculair strand en luxe faciliteiten biedt dit unieke resort een perfect toevluchtsoord. Geniet van het prachtige uitzicht vanuit een uitnodigend zwembad o",
+    "imageUrl": "https://images.corendonresources.com/L1E3596A1W1024H684.jpg?v=221202085953",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 663,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 192
+  },
+  {
+    "id": "corendon-aqua-fantasy-aquapark-hotel-spa-kuafa",
+    "title": "Ultra all-inclusive resort Kusadasi",
+    "destination": "Kusadasi, Turkije",
+    "hotelName": "Aqua Fantasy Aquapark Hotel & Spa",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Bayraklidede, Turkije — met privéstrand",
+    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
+    "tripDesc": "in Bayraklidede, all-inclusive, 5-sterren, gastwaardering 8,7.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi",
+      "wandelen"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,7",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "3 buitenzwembad(en)"
+    ],
+    "description": "Aqua Fantasy Aquapark Hotel & Spa is de ultieme bestemming voor een zonnige familievakantie vol actie en ontspanning. Dit populaire vakantiepark in Kusadasi heeft alles in huis om jong en oud een geweldige tijd te bezorgen. Met een gigantisch aquapar",
+    "imageUrl": "https://images.corendonresources.com/L1E926A1W1024H684.jpg?v=230413151654",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 771,
+        "_addedAt": "2026-12-08"
+      },
+      {
+        "maand": "september",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 661,
+        "_addedAt": "2026-12-04"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 192
+  },
+  {
+    "id": "corendon-concorde-moreen-beach-mscon",
+    "title": "All-inclusive resort Marsa Alam",
+    "destination": "Marsa Alam, Egypte",
+    "hotelName": "Concorde Moreen Beach",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marsa Alam, Egypte — met spa & wellness",
+    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
+    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 8,7.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,7",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Het 5-sterren Concorde Moreen Beach biedt u een panoramisch uitzicht over de Rode Zee en ligt midden in de baai van Abu Dabour, een van de meest mooie duikplaatsen van Egypte. Het Concorde Moreen Beach biedt vriendelijk personeel, 4 heerlijke zwembad",
+    "imageUrl": "https://images.corendonresources.com/L1E3818A1W1024H684.jpg?v=251021165813",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 657,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
     "_score": 192
   },
   {
@@ -2859,119 +3012,12 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 961,
-        "_addedAt": "2026-12-07"
+        "prijs": 887,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Kos-Stad Lambi, all-inclusive, 5-sterren, gastwaardering 9,1.",
-    "_score": 191
-  },
-  {
-    "id": "corendon-fly-go-pelagos-suites-hotel-spa-kopegf",
-    "title": "All-inclusive resort Kos",
-    "destination": "Kos, Griekenland",
-    "hotelName": "Fly & Go Pelagos Suites Hotel & Spa",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Kos-Stad Lambi, Griekenland — met privéstrand",
-    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 9,1",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 100m"
-    ],
-    "description": "Dompel je onder in de luxe van het 5-sterrenresort Pelagos Suites Hotel & Spa waar kwaliteit, gastvrijheid en een perfect serviceniveau perfect bij elkaar komen. Het vriendelijke personeel doet er alles aan om je een onvergetelijke vakantie te bezorg",
-    "imageUrl": "https://images.corendonresources.com/L1E12610A5W0H0.jpg?v=260226113357",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 1080,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Kos-Stad Lambi, all-inclusive, 5-sterren, gastwaardering 9,1.",
-    "_score": 191
-  },
-  {
-    "id": "corendon-sunrise-arabian-beach-resort-grand-select-shsab",
-    "title": "All-inclusive resort Sharm el Sheikh",
-    "destination": "Sharm el Sheikh, Egypte",
-    "hotelName": "Sunrise Arabian Beach Resort Grand Select",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Sharks Bay, Egypte — met privéstrand",
-    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
-    "tripDesc": "in Sharks Bay, all-inclusive, 5-sterren, gastwaardering 9,1.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 9,1",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "4 buitenzwembad(en)"
-    ],
-    "description": "Ontdek de geest van de Arabische sfeer in het Sunrise Arabian Beach Resort -Grand Select- en ervaar een plek waar sprankelend blauw water naadloos overgaat in fantastisch zandstrand. Gelegen in Sharks Bay met uitzicht op het populaire eiland Tiran li",
-    "imageUrl": "https://images.corendonresources.com/L1E10330A1W1024H684.jpg?v=261125163938",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 825,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 191
   },
   {
@@ -3023,7 +3069,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 753,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3074,8 +3120,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 720,
-        "_addedAt": "2026-12-03"
+        "prijs": 721,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "mei",
@@ -3142,8 +3188,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 602,
-        "_addedAt": "2026-12-07"
+        "prijs": 538,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3196,8 +3242,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 637,
-        "_addedAt": "2026-12-04"
+        "prijs": 688,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "oktober",
@@ -3212,88 +3258,27 @@ const trips = [
     "_score": 190
   },
   {
-    "id": "corendon-fly-go-venosa-beach-divenf",
-    "title": "Ultra all-inclusive resort Didim",
-    "destination": "Didim, Turkije",
-    "hotelName": "Fly & Go Venosa Beach",
+    "id": "corendon-sol-nessebar-palace-vanes",
+    "title": "All-inclusive resort Nessebar",
+    "destination": "Nessebar, Bulgarije",
+    "hotelName": "Sol Nessebar Palace",
     "sfeer": [
       "allinclusive",
       "comfort",
       "strand",
+      "rustig",
       "resort"
     ],
     "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Didim-Centrum, Turkije — met privéstrand",
-    "whyThisTrip": "Apollotempel, Altinkum-strand met drie baaien en een ontspannen Turkse sfeer. Rustiger dan Bodrum.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,7",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "Bij Venosa Beach Resort in Didim staat alles in het teken van comfort, plezier en ontspannen aan zee. Dit populaire hotel ligt direct aan een privéstrand en is van alle gemakken voorzien voor een heerlijke vakantie met het hele gezin. Grote zwembaden",
-    "imageUrl": "https://images.corendonresources.com/L1E12494A5W0H0.jpg?v=241210123658",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 781,
-        "_addedAt": "2026-12-04"
-      },
-      {
-        "maand": "oktober",
-        "duur": 4,
-        "airport": "AMS",
-        "prijs": 863,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Didim-Centrum, all-inclusive, 5-sterren, gastwaardering 8,7.",
-    "_score": 190
-  },
-  {
-    "id": "corendon-voya-beach-resort-vavoy",
-    "title": "Ultra all-inclusive resort Sveti Vlas",
-    "destination": "Sveti Vlas, Bulgarije",
-    "hotelName": "Voya Beach Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
+    "boardType": "All-inclusive",
     "vluchtduur": "2u45",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Sveti Vlas, Bulgarije — met spa & wellness",
-    "whyThisTrip": "Modern badplaatsje naast Nessebar, met jachthavens en een rustig strand aan de Zwarte Zee. Luxer dan Sunny Beach.",
-    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 9,5.",
+    "matchReason": "All-inclusive in Nessebar, Bulgarije — met privéstrand",
+    "whyThisTrip": "UNESCO-oude stad op een schiereiland, omringd door stranden. Bulgaarse geschiedenis aan de Zwarte Zee.",
+    "tripDesc": "all-inclusive, 5-sterren, beoordeeld met een 8,4.",
     "tags": [
       "allinclusive",
-      "ultra-allinclusive",
       "5-sterren",
       "luxe",
       "strand",
@@ -3306,25 +3291,25 @@ const trips = [
     ],
     "highlights": [
       "5-sterren accommodatie",
-      "Gastwaardering: 9,5",
-      "Ultra All Inclusive",
+      "Gastwaardering: 8,4",
+      "All Inclusive",
       "Vlucht inbegrepen",
-      "Strand op 50m"
+      "3 buitenzwembad(en)"
     ],
-    "description": "Welkom bij Voya Beach Resort, het luxe 5-sterren Ultra All Inclusive paradijs aan het heerlijke zandstrand van Sveti Vlas. Hier geniet je 24/7 van culinaire hoogtepunten in 5 stijlvolle restaurants en diverse bars. 6-gangendiner? Niks geks. Niet voor",
-    "imageUrl": "https://images.corendonresources.com/L1E10473A1W1024H684.jpg?v=260828145921",
+    "description": "Picture this: een rustig, stijlvol resort aan het strand, omringd door een groen park en weelderige tuinen. Hotel Sol Nessebar Palace is een echte aanrader, óók voor gezinnen met kinderen. Het 4-sterrenhotel aan de Bulgaarse Zwarte Zeekust is zo ontw",
+    "imageUrl": "https://images.corendonresources.com/L1E549A1W1024H684.jpg?v=251015171333",
     "affiliatePartner": "Corendon",
     "variants": [
       {
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1329,
-        "_addedAt": "2026-12-07"
+        "prijs": 730,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
-    "_score": 190
+    "_score": 189
   },
   {
     "id": "corendon-esencia-de-la-palma-by-princess-lpepp",
@@ -3370,8 +3355,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 839,
-        "_addedAt": "2026-12-04"
+        "prijs": 840,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "april",
@@ -3430,8 +3415,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 784,
-        "_addedAt": "2026-12-07"
+        "prijs": 650,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -3439,6 +3424,58 @@ const trips = [
         "airport": "AMS",
         "prijs": 639,
         "_addedAt": "2026-12-04"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 188
+  },
+  {
+    "id": "corendon-fly-go-elegance-hotel-maelef",
+    "title": "All-inclusive resort Marmaris",
+    "destination": "Marmaris, Turkije",
+    "hotelName": "Fly & Go Elegance Hotel",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marmaris-Centrum, Turkije — met privéstrand",
+    "whyThisTrip": "Langgerekte boulevard, watertaxi naar Dalyan en schildpadden, en dagtrips naar het Griekse eiland Rhodos.",
+    "tripDesc": "in Marmaris-Centrum, all-inclusive, 5-sterren, beoordeeld met een 8,3.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,3",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Elegance Hotel (voorheen Elegance Hotels International) is een hotelketen die garant staat voor een hoge kwaliteit. Het hotel besteedt veel aandacht aan zowel de inrichting als de service, waarbij elk detail zorgvuldig wordt overwogen. Of je nu met h",
+    "imageUrl": "https://images.corendonresources.com/L1E12499A5W0H0.jpg?v=260924091910",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 676,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3493,8 +3530,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 666,
-        "_addedAt": "2026-12-07"
+        "prijs": 561,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3550,8 +3587,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 400,
-        "_addedAt": "2026-12-04"
+        "prijs": 401,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3606,8 +3643,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 633,
-        "_addedAt": "2026-12-07"
+        "prijs": 527,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -3666,8 +3703,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 716,
-        "_addedAt": "2026-12-07"
+        "prijs": 576,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -3726,8 +3763,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 760,
-        "_addedAt": "2026-12-07"
+        "prijs": 620,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -3739,183 +3776,6 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Turgutreis, all-inclusive, 5-sterren, beoordeeld met een 8,2.",
-    "_score": 187
-  },
-  {
-    "id": "corendon-sunrise-montemare-resort-grand-select--shmom",
-    "title": "All-inclusive resort Sharm el Sheikh",
-    "destination": "Sharm el Sheikh, Egypte",
-    "hotelName": "Sunrise Montemare Resort -Grand Select-",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Ras Um El Sid, Egypte — met privéstrand",
-    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
-    "tripDesc": "in Ras Um El Sid, all-inclusive, 5-sterren, gastwaardering 8,7.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,7",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 500m"
-    ],
-    "description": "Ervaar een oase van comfort en luxe in het Sunrise Montemare Resort-Grand Select-. Met een spectaculair strand en luxe faciliteiten biedt dit unieke resort een perfect toevluchtsoord. Geniet van het prachtige uitzicht vanuit een uitnodigend zwembad o",
-    "imageUrl": "https://images.corendonresources.com/L1E3596A1W1024H684.jpg?v=221202085953",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 909,
-        "_addedAt": "2026-11-23"
-      },
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 793,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 187
-  },
-  {
-    "id": "corendon-aqua-fantasy-aquapark-hotel-spa-kuafa",
-    "title": "Ultra all-inclusive resort Kusadasi",
-    "destination": "Kusadasi, Turkije",
-    "hotelName": "Aqua Fantasy Aquapark Hotel & Spa",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Bayraklidede, Turkije — met privéstrand",
-    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
-    "tripDesc": "in Bayraklidede, all-inclusive, 5-sterren, gastwaardering 8,7.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi",
-      "wandelen"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,7",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "Aqua Fantasy Aquapark Hotel & Spa is de ultieme bestemming voor een zonnige familievakantie vol actie en ontspanning. Dit populaire vakantiepark in Kusadasi heeft alles in huis om jong en oud een geweldige tijd te bezorgen. Met een gigantisch aquapar",
-    "imageUrl": "https://images.corendonresources.com/L1E926A1W1024H684.jpg?v=230413151654",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 902,
-        "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 661,
-        "_addedAt": "2026-12-04"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 187
-  },
-  {
-    "id": "corendon-concorde-moreen-beach-mscon",
-    "title": "All-inclusive resort Marsa Alam",
-    "destination": "Marsa Alam, Egypte",
-    "hotelName": "Concorde Moreen Beach",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Marsa Alam, Egypte — met spa & wellness",
-    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
-    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 8,7.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,7",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "Het 5-sterren Concorde Moreen Beach biedt u een panoramisch uitzicht over de Rode Zee en ligt midden in de baai van Abu Dabour, een van de meest mooie duikplaatsen van Egypte. Het Concorde Moreen Beach biedt vriendelijk personeel, 4 heerlijke zwembad",
-    "imageUrl": "https://images.corendonresources.com/L1E3818A1W1024H684.jpg?v=251021165813",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 837,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 187
   },
   {
@@ -3963,12 +3823,187 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "all-inclusive, 4-sterren, gastwaardering 8,8.",
     "_score": 186
+  },
+  {
+    "id": "corendon-batihan-beach-resort-spa-kubat",
+    "title": "Ultra all-inclusive resort Kusadasi",
+    "destination": "Kusadasi, Turkije",
+    "hotelName": "Batihan Beach Resort & Spa",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Long Beach, Turkije — met privéstrand",
+    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
+    "tripDesc": "in Long Beach, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,0",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "4 buitenzwembad(en)"
+    ],
+    "description": "In het Batihan Beach Resort & Spa zul je met het hele gezin genieten van een heerlijke vakantie onder de Turkse zon. Het resort ligt direct aan het strand en biedt tal van faciliteiten voor jong en oud. Zo vind je er diverse restaurants, een Spa Cent",
+    "imageUrl": "https://images.corendonresources.com/L1E221A1W1024H684.jpg?v=220523135301",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 611,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 186
+  },
+  {
+    "id": "corendon-fly-go-venosa-beach-divenf",
+    "title": "Ultra all-inclusive resort Didim",
+    "destination": "Didim, Turkije",
+    "hotelName": "Fly & Go Venosa Beach",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Didim-Centrum, Turkije — met privéstrand",
+    "whyThisTrip": "Apollotempel, Altinkum-strand met drie baaien en een ontspannen Turkse sfeer. Rustiger dan Bodrum.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,7",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Bij Venosa Beach Resort in Didim staat alles in het teken van comfort, plezier en ontspannen aan zee. Dit populaire hotel ligt direct aan een privéstrand en is van alle gemakken voorzien voor een heerlijke vakantie met het hele gezin. Grote zwembaden",
+    "imageUrl": "https://images.corendonresources.com/L1E12494A5W0H0.jpg?v=241210123658",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 831,
+        "_addedAt": "2026-12-08"
+      },
+      {
+        "maand": "oktober",
+        "duur": 4,
+        "airport": "AMS",
+        "prijs": 863,
+        "_addedAt": "2026-12-07"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Didim-Centrum, all-inclusive, 5-sterren, gastwaardering 8,7.",
+    "_score": 185
+  },
+  {
+    "id": "corendon-richmond-ephesus-kuric",
+    "title": "All-inclusive resort Kusadasi",
+    "destination": "Kusadasi, Turkije",
+    "hotelName": "Richmond Ephesus",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Pamucak, Turkije — met spa & wellness",
+    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
+    "tripDesc": "in Pamucak, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,0",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "3 buitenzwembad(en)"
+    ],
+    "description": "Stel je eens voor. Je ligt heerlijk te genieten op een ligbed, terwijl de kinderen zich vermaken bij de miniclub of in de speeltuin. Klinkt ongelooflijk, maar bij Richmond Ephesus kan dit allemaal. Wil je niet alleen maar zonnebaden of zwemmen, dan k",
+    "imageUrl": "https://images.corendonresources.com/L1E86A1W1024H684.jpg?v=220523132848",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 669,
+        "_addedAt": "2026-12-08"
+      },
+      {
+        "maand": "september",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 647,
+        "_addedAt": "2026-12-04"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 185
   },
   {
     "id": "corendon-sol-luna-bay-vasol",
@@ -4013,66 +4048,12 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 737,
-        "_addedAt": "2026-12-07"
+        "prijs": 671,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 185
-  },
-  {
-    "id": "corendon-sol-nessebar-palace-vanes",
-    "title": "All-inclusive resort Nessebar",
-    "destination": "Nessebar, Bulgarije",
-    "hotelName": "Sol Nessebar Palace",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Nessebar, Bulgarije — met privéstrand",
-    "whyThisTrip": "UNESCO-oude stad op een schiereiland, omringd door stranden. Bulgaarse geschiedenis aan de Zwarte Zee.",
-    "tripDesc": "all-inclusive, 5-sterren, beoordeeld met een 8,4.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,4",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "Picture this: een rustig, stijlvol resort aan het strand, omringd door een groen park en weelderige tuinen. Hotel Sol Nessebar Palace is een echte aanrader, óók voor gezinnen met kinderen. Het 4-sterrenhotel aan de Bulgaarse Zwarte Zeekust is zo ontw",
-    "imageUrl": "https://images.corendonresources.com/L1E549A1W1024H684.jpg?v=251015171333",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 802,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 184
   },
   {
     "id": "corendon-infinity-by-yelken-aquapark-resort-kusadasi-kuimb",
@@ -4129,8 +4110,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 884,
-        "_addedAt": "2026-12-07"
+        "prijs": 733,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -4138,58 +4119,6 @@ const trips = [
         "airport": "AMS",
         "prijs": 569,
         "_addedAt": "2026-12-04"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 183
-  },
-  {
-    "id": "corendon-fly-go-elegance-hotel-maelef",
-    "title": "All-inclusive resort Marmaris",
-    "destination": "Marmaris, Turkije",
-    "hotelName": "Fly & Go Elegance Hotel",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Marmaris-Centrum, Turkije — met privéstrand",
-    "whyThisTrip": "Langgerekte boulevard, watertaxi naar Dalyan en schildpadden, en dagtrips naar het Griekse eiland Rhodos.",
-    "tripDesc": "in Marmaris-Centrum, all-inclusive, 5-sterren, beoordeeld met een 8,3.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,3",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "Elegance Hotel (voorheen Elegance Hotels International) is een hotelketen die garant staat voor een hoge kwaliteit. Het hotel besteedt veel aandacht aan zowel de inrichting als de service, waarbij elk detail zorgvuldig wordt overwogen. Of je nu met h",
-    "imageUrl": "https://images.corendonresources.com/L1E12499A5W0H0.jpg?v=260924091910",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 810,
-        "_addedAt": "2026-12-07"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4241,7 +4170,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 423,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4293,8 +4222,59 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 948,
-        "_addedAt": "2026-12-07"
+        "prijs": 810,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 182
+  },
+  {
+    "id": "corendon-hvd-club-hotel-bor-vabor",
+    "title": "Ultra all-inclusive hotel Sunny Beach",
+    "destination": "Sunny Beach, Bulgarije",
+    "hotelName": "HVD Club Hotel Bor",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
+    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
+    "tripDesc": "all-inclusive, 4-sterren, gastwaardering 8,9.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,9",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen"
+    ],
+    "description": "HVD Club Hotel Bor is het ideale familiehotel in Sunny Beach. Vlak bij het brede, uitgestrekte zandstrand van deze gezellige badplaats en op slechts 100 meter van het levendige centrum. Dé plek om lekker doorheen te lopen en te genieten van de sfeer.",
+    "imageUrl": "https://images.corendonresources.com/L1E9904A1W1024H684.jpg?v=251015113341",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 749,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4353,120 +4333,6 @@ const trips = [
     "_score": 181
   },
   {
-    "id": "corendon-batihan-beach-resort-spa-kubat",
-    "title": "Ultra all-inclusive resort Kusadasi",
-    "destination": "Kusadasi, Turkije",
-    "hotelName": "Batihan Beach Resort & Spa",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Long Beach, Turkije — met privéstrand",
-    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
-    "tripDesc": "in Long Beach, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,0",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen",
-      "4 buitenzwembad(en)"
-    ],
-    "description": "In het Batihan Beach Resort & Spa zul je met het hele gezin genieten van een heerlijke vakantie onder de Turkse zon. Het resort ligt direct aan het strand en biedt tal van faciliteiten voor jong en oud. Zo vind je er diverse restaurants, een Spa Cent",
-    "imageUrl": "https://images.corendonresources.com/L1E221A1W1024H684.jpg?v=220523135301",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 869,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 181
-  },
-  {
-    "id": "corendon-richmond-ephesus-kuric",
-    "title": "All-inclusive resort Kusadasi",
-    "destination": "Kusadasi, Turkije",
-    "hotelName": "Richmond Ephesus",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Pamucak, Turkije — met spa & wellness",
-    "whyThisTrip": "Op een steenworp van Efeze, met een levendig centrum en stranden. Ideaal als je cultuur en strand wilt combineren.",
-    "tripDesc": "in Pamucak, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,0",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "Stel je eens voor. Je ligt heerlijk te genieten op een ligbed, terwijl de kinderen zich vermaken bij de miniclub of in de speeltuin. Klinkt ongelooflijk, maar bij Richmond Ephesus kan dit allemaal. Wil je niet alleen maar zonnebaden of zwemmen, dan k",
-    "imageUrl": "https://images.corendonresources.com/L1E86A1W1024H684.jpg?v=220523132848",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 818,
-        "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 647,
-        "_addedAt": "2026-12-04"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 180
-  },
-  {
     "id": "corendon-tiara-beach-vatia",
     "title": "All-inclusive hotel Sunny Beach",
     "destination": "Sunny Beach, Bulgarije",
@@ -4509,8 +4375,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 781,
-        "_addedAt": "2026-12-07"
+        "prijs": 712,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4563,8 +4429,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 895,
-        "_addedAt": "2026-12-07"
+        "prijs": 806,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4615,65 +4481,12 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1088,
-        "_addedAt": "2026-12-07"
+        "prijs": 940,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 178
-  },
-  {
-    "id": "corendon-flamenco-beach-resort-hufia",
-    "title": "All-inclusive hotel Marsa Alam",
-    "destination": "Marsa Alam, Egypte",
-    "hotelName": "Flamenco Beach & Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in El Quseir, Egypte — met privéstrand",
-    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 7,9",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "4 buitenzwembad(en)"
-    ],
-    "description": "Flamenco Beach Resort vlak bij El Quseir is een viersterrenresort dat direct aan een privéstrand met een koraalrif ligt. Het resort beschikt over zes zwembaden en biedt directe toegang tot de Rode Zee, ideaal voor snorkel- en duikliefhebbers. De kame",
-    "imageUrl": "https://images.corendonresources.com/L1E1797A1W1024H684.jpg?v=250320153954",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 480,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "tripDesc": "in El Quseir, all-inclusive, 4-sterren, beoordeeld met een 7,9.",
-    "_score": 177
   },
   {
     "id": "corendon-fly-go-princesa-yaiza-suite-hotel-resort-laprif",
@@ -4727,26 +4540,25 @@ const trips = [
     "_score": 177
   },
   {
-    "id": "corendon-hvd-club-hotel-bor-vabor",
-    "title": "Ultra all-inclusive hotel Sunny Beach",
-    "destination": "Sunny Beach, Bulgarije",
-    "hotelName": "HVD Club Hotel Bor",
+    "id": "corendon-alua-helios-bay-vaahb",
+    "title": "All-inclusive hotel Obzor",
+    "destination": "Obzor, Bulgarije",
+    "hotelName": "Alua Helios Bay",
     "sfeer": [
       "allinclusive",
       "comfort",
       "strand"
     ],
     "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
+    "boardType": "All-inclusive",
     "vluchtduur": "2u45",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
-    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
-    "tripDesc": "all-inclusive, 4-sterren, gastwaardering 8,9.",
+    "matchReason": "All-inclusive in Obzor, Bulgarije — met privéstrand",
+    "whyThisTrip": "Rustig kustplaatsje met lang zandstrand en Thracische ruïnes. Onontdekt Bulgarije zonder massatoerisme.",
+    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 8,4.",
     "tags": [
       "allinclusive",
-      "ultra-allinclusive",
       "4-sterren",
       "strand",
       "pool",
@@ -4754,24 +4566,26 @@ const trips = [
       "fitness",
       "entertainment",
       "centraal",
+      "snorkelen",
       "wifi"
     ],
     "highlights": [
       "4-sterren accommodatie",
-      "Gastwaardering: 8,9",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen"
+      "Gastwaardering: 8,4",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 500m"
     ],
-    "description": "HVD Club Hotel Bor is het ideale familiehotel in Sunny Beach. Vlak bij het brede, uitgestrekte zandstrand van deze gezellige badplaats en op slechts 100 meter van het levendige centrum. Dé plek om lekker doorheen te lopen en te genieten van de sfeer.",
-    "imageUrl": "https://images.corendonresources.com/L1E9904A1W1024H684.jpg?v=251015113341",
+    "description": "Het fijne familiehotel Alua Helios Bay ligt direct aan het strand en op loopafstand van het kleine en gezellige centrum van Obzor. Het hotel beschikt over een prachtig zwembad met uitzicht op zee. Je trek kun je stillen in het buffetrestaurant, het s",
+    "imageUrl": "https://images.corendonresources.com/L1E10793A1W1024H684.jpg?v=241107133137",
     "affiliatePartner": "Corendon",
     "variants": [
       {
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 878,
-        "_addedAt": "2026-12-07"
+        "prijs": 717,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4822,11 +4636,118 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 752,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 176
+  },
+  {
+    "id": "corendon-pickalbatros-palace-hotel-mspph",
+    "title": "All-inclusive resort Marsa Alam",
+    "destination": "Marsa Alam, Egypte",
+    "hotelName": "Pickalbatros Palace Hotel",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
+    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Bij het elegante Hotel Albatros Palace Port Ghalib kun je genieten van luxe en comfort in een geweldige omgeving. Dit hotel ligt vlak bij de haven van Port Ghalib en beschikt over een eigen strand met fijn, goudkleurig zand. Naast het strand ligt een",
+    "imageUrl": "https://images.corendonresources.com/L1E12761A1W1024H684.jpg?v=251202155336",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "december",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 789,
+        "_addedAt": "2026-11-24"
+      }
+    ],
+    "prijsPeilDatum": "november 2026",
+    "tripDesc": "all-inclusive, 5-sterren.",
+    "_score": 175
+  },
+  {
+    "id": "corendon-pickalbatros-vita-resort-msvit",
+    "title": "All-inclusive resort Marsa Alam",
+    "destination": "Marsa Alam, Egypte",
+    "hotelName": "Pickalbatros Vita Resort",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
+    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
+    "tripDesc": "all-inclusive, 5-sterren.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "9 buitenzwembad(en)"
+    ],
+    "description": "Beleef de perfecte mix van ontspanning en avontuur aan de Rode Zee in het prachtige Pickalbatros Vita Resort, vlak bij Marsa Alam. Dit ruim opgezette resort verwelkomt je in een oriëntaalse sfeer waar luxe en cultuur samenkomen. Geniet van moderne vo",
+    "imageUrl": "https://images.corendonresources.com/L1E12996A1W1024H684.jpg?v=251202121057",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 707,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 175
   },
   {
     "id": "corendon-sbh-monica-beach-fumon",
@@ -4893,8 +4814,8 @@ const trips = [
         "maand": "mei",
         "duur": 4,
         "airport": "AMS",
-        "prijs": 444,
-        "_addedAt": "2026-12-07"
+        "prijs": 437,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4945,8 +4866,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 775,
-        "_addedAt": "2026-12-07"
+        "prijs": 731,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "april",
@@ -5013,8 +4934,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 741,
-        "_addedAt": "2026-12-07"
+        "prijs": 733,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5077,64 +4998,12 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 837,
-        "_addedAt": "2026-12-07"
+        "prijs": 821,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Costa Calma, all-inclusive, 4-sterren, beoordeeld met een 8,4.",
-    "_score": 172
-  },
-  {
-    "id": "corendon-alua-helios-bay-vaahb",
-    "title": "All-inclusive hotel Obzor",
-    "destination": "Obzor, Bulgarije",
-    "hotelName": "Alua Helios Bay",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Obzor, Bulgarije — met privéstrand",
-    "whyThisTrip": "Rustig kustplaatsje met lang zandstrand en Thracische ruïnes. Onontdekt Bulgarije zonder massatoerisme.",
-    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 8,4.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,4",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 500m"
-    ],
-    "description": "Het fijne familiehotel Alua Helios Bay ligt direct aan het strand en op loopafstand van het kleine en gezellige centrum van Obzor. Het hotel beschikt over een prachtig zwembad met uitzicht op zee. Je trek kun je stillen in het buffetrestaurant, het s",
-    "imageUrl": "https://images.corendonresources.com/L1E10793A1W1024H684.jpg?v=241107133137",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 841,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 172
   },
   {
@@ -5181,8 +5050,8 @@ const trips = [
         "maand": "januari",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 575,
-        "_addedAt": "2026-12-07"
+        "prijs": 536,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "maart",
@@ -5240,8 +5109,8 @@ const trips = [
         "maand": "september",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 750,
-        "_addedAt": "2026-12-07"
+        "prijs": 692,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5292,7 +5161,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 885,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5342,8 +5211,112 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 729,
-        "_addedAt": "2026-12-07"
+        "prijs": 669,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 171
+  },
+  {
+    "id": "corendon-club-hotel-li-suari-salsu",
+    "title": "All-inclusive hotel Sardinië",
+    "destination": "Sardinië, Italië",
+    "hotelName": "Club Hotel Li Suari",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "rustig"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u15",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in San Teodoro, Italië — met privéstrand",
+    "whyThisTrip": "Costa Smeralda, turquoise baaien bij Cala Gonone en nuraghen-ruïnes. Spectaculaire natuur en helder water.",
+    "tripDesc": "in San Teodoro, all-inclusive, 4-sterren, beoordeeld met een 7,8.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 7,8",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 250m"
+    ],
+    "description": "Club Hotel Li Suari op Sardinië biedt een rustig toevluchtsoord, gunstig gelegen op loopafstand van het strand en slechts 1 kilometer van het schilderachtige San Teodoro. Dit charmante hotel is de perfecte plek om te ontspannen en te genieten van de ",
+    "imageUrl": "https://images.corendonresources.com/L1E12169A1W1024H684.jpg?v=260513120645",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 649,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 171
+  },
+  {
+    "id": "corendon-fly-go-club-hotel-li-suari-salsuf",
+    "title": "All-inclusive hotel Sardinië",
+    "destination": "Sardinië, Italië",
+    "hotelName": "Fly & Go Club Hotel Li Suari",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "rustig"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u15",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in San Teodoro, Italië — met privéstrand",
+    "whyThisTrip": "Costa Smeralda, turquoise baaien bij Cala Gonone en nuraghen-ruïnes. Spectaculaire natuur en helder water.",
+    "tripDesc": "in San Teodoro, all-inclusive, 4-sterren, beoordeeld met een 7,8.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 7,8",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 250m"
+    ],
+    "description": "Club Hotel Li Suari op Sardinië biedt een rustig toevluchtsoord, gunstig gelegen op loopafstand van het strand en slechts 1 kilometer van het schilderachtige San Teodoro. Dit charmante hotel is de perfecte plek om te ontspannen en te genieten van de ",
+    "imageUrl": "https://images.corendonresources.com/L1E14194A5W0H0.jpg?v=260520095839",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 791,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5393,8 +5366,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 769,
-        "_addedAt": "2026-12-07"
+        "prijs": 725,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "april",
@@ -5413,6 +5386,59 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Jandia, all-inclusive, 4-sterren, beoordeeld met een 7,7.",
+    "_score": 170
+  },
+  {
+    "id": "corendon-pickalbatros-oasis-hotel-msoas",
+    "title": "All-inclusive resort Marsa Alam",
+    "destination": "Marsa Alam, Egypte",
+    "hotelName": "Pickalbatros Oasis Hotel",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
+    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Welkom bij Pickalbatros Oasis Hotel, de ideale plek voor een vakantie vol luxe en avontuur. Het resort ligt direct aan een prachtig privéstrand en biedt alles wat je nodig hebt voor een onvergetelijke ervaring. Ga los in het aquapark met spannende gl",
+    "imageUrl": "https://images.corendonresources.com/L1E12756A1W1024H684.jpg?v=251127173257",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 842,
+        "_addedAt": "2026-12-04"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "all-inclusive, 5-sterren.",
     "_score": 170
   },
   {
@@ -5460,8 +5486,60 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 1157,
-        "_addedAt": "2026-12-07"
+        "prijs": 843,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 170
+  },
+  {
+    "id": "corendon-fly-go-sunis-efes-royal-palace-kuefef",
+    "title": "Ultra all-inclusive resort Ozdere",
+    "destination": "Ozdere, Turkije",
+    "hotelName": "Fly & Go Sunis Efes Royal Palace",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Ozdere, Turkije — met privéstrand",
+    "whyThisTrip": "Breed zandstrand, warmwaterbronnen en fruitboomgaarden. Onbekend Turks kustplaatsje voor rust.",
+    "tripDesc": "all-inclusive, 5-sterren.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Sunis Efes Royal Palace is een prachtig vakantiecomplex, ligt direct aan het strand en is uitermate geschikt voor families met kinderen en koppels. Er is voldoende te beleven, zoals een miniclub voor kinderen, een Spa Center, diverse restaurants, een",
+    "imageUrl": "https://images.corendonresources.com/L1E12498A5W0H0.jpg?v=260224141207",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 1037,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5515,8 +5593,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 1012,
-        "_addedAt": "2026-12-07"
+        "prijs": 882,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5566,8 +5644,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 782,
-        "_addedAt": "2026-12-07"
+        "prijs": 694,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5619,12 +5697,62 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 873,
-        "_addedAt": "2026-12-07"
+        "prijs": 866,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 169
+  },
+  {
+    "id": "corendon-villa-list-vavil",
+    "title": "All-inclusive hotel Sozopol",
+    "destination": "Sozopol, Bulgarije",
+    "hotelName": "Villa List",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Sozopol, Bulgarije — direct aan zee",
+    "whyThisTrip": "volledig ontzorgd met all-inclusive — ontdek Sozopol in Bulgarije.",
+    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 7,5.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "wifi",
+      "romantisch"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 7,5",
+      "All Inclusive",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Het schitterende en comfortabele 4-sterren Villa List is gelegen in de romantische vissersstad Sozopol, vrijwel direct aan het strand en op slecht 5 minuten loopafstand van de oude binnenstad. Kom volledig tot rust in Villa List! TIP: boek deze vakan",
+    "imageUrl": "https://images.corendonresources.com/L1E1632A1W1024H684.jpg?v=251127170519",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 749,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 168
   },
   {
     "id": "corendon-fly-go-sbh-costa-calma-palace-fuscpf",
@@ -5669,7 +5797,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 798,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5714,115 +5842,11 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 579,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 167
-  },
-  {
-    "id": "corendon-club-hotel-li-suari-salsu",
-    "title": "All-inclusive hotel Sardinië",
-    "destination": "Sardinië, Italië",
-    "hotelName": "Club Hotel Li Suari",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u15",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in San Teodoro, Italië — met privéstrand",
-    "whyThisTrip": "Costa Smeralda, turquoise baaien bij Cala Gonone en nuraghen-ruïnes. Spectaculaire natuur en helder water.",
-    "tripDesc": "in San Teodoro, all-inclusive, 4-sterren, beoordeeld met een 7,8.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 7,8",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 250m"
-    ],
-    "description": "Club Hotel Li Suari op Sardinië biedt een rustig toevluchtsoord, gunstig gelegen op loopafstand van het strand en slechts 1 kilometer van het schilderachtige San Teodoro. Dit charmante hotel is de perfecte plek om te ontspannen en te genieten van de ",
-    "imageUrl": "https://images.corendonresources.com/L1E12169A1W1024H684.jpg?v=260513120645",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 866,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 166
-  },
-  {
-    "id": "corendon-fly-go-club-hotel-li-suari-salsuf",
-    "title": "All-inclusive hotel Sardinië",
-    "destination": "Sardinië, Italië",
-    "hotelName": "Fly & Go Club Hotel Li Suari",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u15",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in San Teodoro, Italië — met privéstrand",
-    "whyThisTrip": "Costa Smeralda, turquoise baaien bij Cala Gonone en nuraghen-ruïnes. Spectaculaire natuur en helder water.",
-    "tripDesc": "in San Teodoro, all-inclusive, 4-sterren, beoordeeld met een 7,8.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 7,8",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 250m"
-    ],
-    "description": "Club Hotel Li Suari op Sardinië biedt een rustig toevluchtsoord, gunstig gelegen op loopafstand van het strand en slechts 1 kilometer van het schilderachtige San Teodoro. Dit charmante hotel is de perfecte plek om te ontspannen en te genieten van de ",
-    "imageUrl": "https://images.corendonresources.com/L1E14194A5W0H0.jpg?v=260520095839",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 1009,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 166
   },
   {
     "id": "corendon-the-rif-at-mangrove-beach-cwrif",
@@ -5915,7 +5939,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 913,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "maart",
@@ -5927,6 +5951,57 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "met ontbijt, 5-sterren, beoordeeld met een 8,3.",
+    "_score": 165
+  },
+  {
+    "id": "corendon-cordial-mogan-playa-plhcm",
+    "title": "Halfpension hotel Gran Canaria",
+    "destination": "Gran Canaria, Spanje",
+    "hotelName": "Cordial Mogan Playa",
+    "sfeer": [
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Halfpension",
+    "vluchtduur": "2u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Halfpension in Puerto de Mogan, Spanje — met spa & wellness",
+    "whyThisTrip": "Duinen van Maspalomas, het koloniale Vegueta in Las Palmas en bergdorpjes in het binnenland. Mini-continent.",
+    "tripDesc": "in Puerto de Mogan, halfpension, 4-sterren, gastwaardering 9,3.",
+    "tags": [
+      "halfpension",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 9,3",
+      "Halfpension",
+      "Vlucht inbegrepen",
+      "Strand op 300m"
+    ],
+    "description": "Het heerlijke 4-sterren Cordial Mogan Playa Hotel ligt vlak bij het plaatsje Puerto de Morgan en het strand. Het hotel is als een authentieke Canarisch dorpje gebouwd en beschikt over tal van faciliteiten. Zo is er een Spa Center, zijn er 3 restauran",
+    "imageUrl": "https://images.corendonresources.com/L1E9370A1W1024H684.jpg?v=240619103822",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "juni",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 772,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
     "_score": 165
   },
   {
@@ -5975,7 +6050,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1375,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6029,59 +6104,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2229,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 165
-  },
-  {
-    "id": "corendon-fly-go-sunis-efes-royal-palace-kuefef",
-    "title": "Ultra all-inclusive resort Ozdere",
-    "destination": "Ozdere, Turkije",
-    "hotelName": "Fly & Go Sunis Efes Royal Palace",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Ozdere, Turkije — met privéstrand",
-    "whyThisTrip": "Breed zandstrand, warmwaterbronnen en fruitboomgaarden. Onbekend Turks kustplaatsje voor rust.",
-    "tripDesc": "all-inclusive, 5-sterren.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Sunis Efes Royal Palace is een prachtig vakantiecomplex, ligt direct aan het strand en is uitermate geschikt voor families met kinderen en koppels. Er is voldoende te beleven, zoals een miniclub voor kinderen, een Spa Center, diverse restaurants, een",
-    "imageUrl": "https://images.corendonresources.com/L1E12498A5W0H0.jpg?v=260224141207",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 1325,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6136,8 +6159,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 1663,
-        "_addedAt": "2026-12-07"
+        "prijs": 1356,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6189,8 +6212,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1499,
-        "_addedAt": "2026-12-07"
+        "prijs": 1299,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6251,7 +6274,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1569,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6311,8 +6334,8 @@ const trips = [
         "maand": "juni",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 1516,
-        "_addedAt": "2026-12-07"
+        "prijs": 1500,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6369,8 +6392,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 652,
-        "_addedAt": "2026-12-04"
+        "prijs": 646,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6420,7 +6443,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 629,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "september",
@@ -6475,7 +6498,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6531,57 +6554,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2179,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 163
-  },
-  {
-    "id": "corendon-villa-list-vavil",
-    "title": "All-inclusive hotel Sozopol",
-    "destination": "Sozopol, Bulgarije",
-    "hotelName": "Villa List",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Sozopol, Bulgarije — direct aan zee",
-    "whyThisTrip": "volledig ontzorgd met all-inclusive — ontdek Sozopol in Bulgarije.",
-    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 7,5.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "centraal",
-      "wifi",
-      "romantisch"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 7,5",
-      "All Inclusive",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Het schitterende en comfortabele 4-sterren Villa List is gelegen in de romantische vissersstad Sozopol, vrijwel direct aan het strand en op slecht 5 minuten loopafstand van de oude binnenstad. Kom volledig tot rust in Villa List! TIP: boek deze vakan",
-    "imageUrl": "https://images.corendonresources.com/L1E1632A1W1024H684.jpg?v=251127170519",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 829,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6630,8 +6603,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 962,
-        "_addedAt": "2026-12-07"
+        "prijs": 882,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6682,18 +6655,11 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 1389,
-        "_addedAt": "2026-11-23"
-      },
-      {
         "maand": "juni",
         "duur": 6,
         "airport": "AMS",
         "prijs": 1387,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6744,7 +6710,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 642,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6803,8 +6769,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 817,
-        "_addedAt": "2026-12-07"
+        "prijs": 650,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6851,69 +6817,12 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 514,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Caniço, met ontbijt, 4-sterren, gastwaardering 9,0.",
     "_score": 162
-  },
-  {
-    "id": "corendon-best-jacaranda-tebja",
-    "title": "Zonvakantie hotel Tenerife",
-    "destination": "Tenerife, Spanje",
-    "hotelName": "Best Jacaranda",
-    "sfeer": [
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "2u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Costa Adeje, Spanje — met spa & wellness",
-    "whyThisTrip": "Teide-vulkaan, walvissen spotten en zwarte lavastranden in het zuiden. Van woestijnlandschap tot tropisch groen.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,3",
-      "Logies en ontbijt",
-      "Vlucht inbegrepen",
-      "Strand op 450m"
-    ],
-    "description": "Lekker relaxen met het hele gezin op Tenerife doe je in Best Jacaranda. Dit mooie 4-sterrenhotel heeft genoeg faciliteiten zodat jij je geen moment hoeft te vervelen. Neem een duik in één van de 4! zwembaden, geniet van de Spaanse zon op het strand o",
-    "imageUrl": "https://images.corendonresources.com/L1E9474A1W1024H684.jpg?v=260225163916",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 356,
-        "_addedAt": "2026-11-23"
-      },
-      {
-        "maand": "maart",
-        "duur": 4,
-        "airport": "AMS",
-        "prijs": 427,
-        "_addedAt": "2026-12-06"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Costa Adeje, met ontbijt, 4-sterren, beoordeeld met een 8,3.",
-    "_score": 161
   },
   {
     "id": "corendon-fly-go-cordial-mogan-playa-plhcmf",
@@ -6959,59 +6868,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1084,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 160
-  },
-  {
-    "id": "corendon-cordial-mogan-playa-plhcm",
-    "title": "Halfpension hotel Gran Canaria",
-    "destination": "Gran Canaria, Spanje",
-    "hotelName": "Cordial Mogan Playa",
-    "sfeer": [
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Halfpension",
-    "vluchtduur": "2u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Halfpension in Puerto de Mogan, Spanje — met spa & wellness",
-    "whyThisTrip": "Duinen van Maspalomas, het koloniale Vegueta in Las Palmas en bergdorpjes in het binnenland. Mini-continent.",
-    "tripDesc": "in Puerto de Mogan, halfpension, 4-sterren, gastwaardering 9,3.",
-    "tags": [
-      "halfpension",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,3",
-      "Halfpension",
-      "Vlucht inbegrepen",
-      "Strand op 300m"
-    ],
-    "description": "Het heerlijke 4-sterren Cordial Mogan Playa Hotel ligt vlak bij het plaatsje Puerto de Morgan en het strand. Het hotel is als een authentieke Canarisch dorpje gebouwd en beschikt over tal van faciliteiten. Zo is er een Spa Center, zijn er 3 restauran",
-    "imageUrl": "https://images.corendonresources.com/L1E9370A1W1024H684.jpg?v=240619103822",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "juni",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 886,
-        "_addedAt": "2026-12-07"
+        "prijs": 970,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7060,7 +6918,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 979,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "juli",
@@ -7117,8 +6975,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 796,
-        "_addedAt": "2026-12-07"
+        "prijs": 674,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7219,7 +7077,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 839,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7349,6 +7207,59 @@ const trips = [
     "_score": 158
   },
   {
+    "id": "corendon-hvd-reina-del-mar-vardm",
+    "title": "Ultra all-inclusive hotel Obzor",
+    "destination": "Obzor, Bulgarije",
+    "hotelName": "HVD Reina Del Mar",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Obzor, Bulgarije — met privéstrand",
+    "whyThisTrip": "Rustig kustplaatsje met lang zandstrand en Thracische ruïnes. Onontdekt Bulgarije zonder massatoerisme.",
+    "tripDesc": "all-inclusive, 4-sterren.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "4 buitenzwembad(en)"
+    ],
+    "description": "In alle luxe vakantie vieren aan de Zwarte Zee… Het kan in het spiksplinternieuwe 4-sterren HVD Reina Del Mar! Dit prachtige hotel heeft alles wat je vakantiehartje begeert: een buffetrestaurant, à-la-carterestaurants en bars om je smaakpapillen te v",
+    "imageUrl": "https://images.corendonresources.com/L1E9902A1W1024H684.jpg?v=220521164753",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 1082,
+        "_addedAt": "2026-12-08"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 158
+  },
+  {
     "id": "corendon-kunuku-aqua-resort-trademark-collection-by-wyndham-cwkun",
     "title": "All-inclusive hotel Sint Willibrordus",
     "destination": "Sint Willibrordus, Curaçao",
@@ -7394,7 +7305,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 987,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7444,8 +7355,8 @@ const trips = [
         "maand": "mei",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 1116,
-        "_addedAt": "2026-12-07"
+        "prijs": 1105,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7500,8 +7411,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 945,
-        "_addedAt": "2026-12-07"
+        "prijs": 870,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7566,7 +7477,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 876,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7667,8 +7578,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 938,
-        "_addedAt": "2026-12-07"
+        "prijs": 931,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7741,59 +7652,6 @@ const trips = [
     "_score": 153
   },
   {
-    "id": "corendon-hvd-reina-del-mar-vardm",
-    "title": "Ultra all-inclusive hotel Obzor",
-    "destination": "Obzor, Bulgarije",
-    "hotelName": "HVD Reina Del Mar",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Obzor, Bulgarije — met privéstrand",
-    "whyThisTrip": "Rustig kustplaatsje met lang zandstrand en Thracische ruïnes. Onontdekt Bulgarije zonder massatoerisme.",
-    "tripDesc": "all-inclusive, 4-sterren.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen",
-      "4 buitenzwembad(en)"
-    ],
-    "description": "In alle luxe vakantie vieren aan de Zwarte Zee… Het kan in het spiksplinternieuwe 4-sterren HVD Reina Del Mar! Dit prachtige hotel heeft alles wat je vakantiehartje begeert: een buffetrestaurant, à-la-carterestaurants en bars om je smaakpapillen te v",
-    "imageUrl": "https://images.corendonresources.com/L1E9902A1W1024H684.jpg?v=220521164753",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 1365,
-        "_addedAt": "2026-12-07"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 153
-  },
-  {
     "id": "corendon-kleopatra-life-hotel-alkpl",
     "title": "Zonvakantie hotel Alanya",
     "destination": "Alanya, Turkije",
@@ -7835,7 +7693,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 311,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7892,8 +7750,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 719,
-        "_addedAt": "2026-12-07"
+        "prijs": 692,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7942,8 +7800,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 324,
-        "_addedAt": "2026-12-07"
+        "prijs": 268,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7993,7 +7851,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 429,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8045,7 +7903,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1145,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8093,9 +7951,16 @@ const trips = [
         "airport": "AMS",
         "prijs": 770,
         "_addedAt": "2026-11-26"
+      },
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 837,
+        "_addedAt": "2026-12-08"
       }
     ],
-    "prijsPeilDatum": "november 2026",
+    "prijsPeilDatum": "december 2026",
     "tripDesc": "in Los Cancajos, met ontbijt, 4-sterren.",
     "_score": 143
   },
@@ -8107,23 +7972,20 @@ const trips = [
     "sfeer": [
       "comfort",
       "strand",
-      "rustig"
+      "rustig",
+      "avontuur"
     ],
     "aanbieder": "Corendon",
     "boardType": "Logies",
     "vluchtduur": "2u30",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Zonvakantie in Breña Baja, Spanje — direct aan zee",
+    "matchReason": "Zonvakantie in Breña Baja, Spanje — scherp geprijsd",
     "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
     "tags": [
       "4-sterren",
-      "strand",
       "pool",
-      "wellness",
-      "entertainment",
-      "centraal",
-      "wifi"
+      "wellness"
     ],
     "highlights": [
       "4-sterren accommodatie",
@@ -8155,6 +8017,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 610,
         "_addedAt": "2026-12-07"
+      },
+      {
+        "maand": "september",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 443,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8162,49 +8031,55 @@ const trips = [
     "_score": 143
   },
   {
-    "id": "corendon-the-kontiki-beach-house-cwbeh",
-    "title": "Zonvakantie hotel Mambo Beach",
-    "destination": "Mambo Beach, Curaçao",
-    "hotelName": "The Kontiki Beach House",
+    "id": "corendon-la-palma-princess-lppri",
+    "title": "Zonvakantie hotel La Palma",
+    "destination": "La Palma, Spanje",
+    "hotelName": "La Palma Princess",
     "sfeer": [
       "comfort",
       "strand",
-      "resort"
+      "rustig",
+      "resort",
+      "natuur"
     ],
     "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "9u30",
+    "boardType": "Ontbijt",
+    "vluchtduur": "2u30",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Zonvakantie in Mambo Beach, Curaçao — 9,0/10 reviews",
-    "whyThisTrip": "Kleurrijke strandtenten, snorkelen en cocktails bij zonsondergang. Het levendigste strand van Curaçao.",
-    "tripDesc": "4-sterren, gastwaardering 9,0.",
+    "matchReason": "Zonvakantie in Fuencaliente, Spanje — direct aan zee",
+    "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
+    "tripDesc": "in Fuencaliente, met ontbijt, 4-sterren.",
     "tags": [
       "4-sterren",
       "strand",
       "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
       "centraal",
       "wifi"
     ],
     "highlights": [
       "4-sterren accommodatie",
-      "Gastwaardering: 9,0",
-      "Logies",
-      "Vlucht inbegrepen"
+      "Gastwaardering: N.A.",
+      "Logies en ontbijt",
+      "Vlucht inbegrepen",
+      "6 buitenzwembad(en)"
     ],
-    "description": "Caribische summer feelings krijg je wel in dit luxe, comfortabele appartementencomplex! Of je nu 's winters of zomers afreist naar dushi Curaçao, een zonnige vakantie zul je hebben. Ga je voor een uitstekende locatie, luxe suites en ruime appartement",
-    "imageUrl": "https://images.corendonresources.com/L1E8971A1W1024H684.jpg?v=251120100352",
+    "description": "La Palma Princess is een comfortabel resort waar ruimte, uitzicht en ontspanning samenkomen. De moderne opzet en relaxte sfeer zorgen ervoor dat je hier direct in de juiste vakantiestemming komt. Een plek waar je de tijd even loslaat en geniet van al",
+    "imageUrl": "https://images.corendonresources.com/L1E14050A1W1024H684.jpg?v=260325091828",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 6,
+        "maand": "april",
+        "duur": 7,
         "airport": "AMS",
-        "prijs": 999,
-        "_addedAt": "2026-11-23"
+        "prijs": 673,
+        "_addedAt": "2026-12-08"
       }
     ],
-    "prijsPeilDatum": "november 2026",
+    "prijsPeilDatum": "december 2026",
     "_score": 143
   },
   {
@@ -8248,62 +8123,11 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 628,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 143
-  },
-  {
-    "id": "corendon-grand-windsock-dive-beach-resort-bngrw",
-    "title": "Zonvakantie hotel Kralendijk",
-    "destination": "Kralendijk, Bonaire",
-    "hotelName": "Grand Windsock Dive & Beach Resort",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "resort",
-      "actief",
-      "avontuur"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "9u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Kralendijk, Bonaire — vlakbij het centrum",
-    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
-    "tripDesc": "4-sterren, gastwaardering 8,9.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,9",
-      "Logies",
-      "Vlucht inbegrepen",
-      "Strand op 250m"
-    ],
-    "description": "Beleef luxe en ontspanning bij Grand Windsock Dive & Beach Resort, een stijlvol resort vlakbij het centrum van Kralendijk. Kies uit moderne appartementen of ruime privévilla's, waarvan sommige zelfs een eigen zwembad op het terras hebben. Neem een du",
-    "imageUrl": "https://images.corendonresources.com/L1E13139A1W1024H684.jpg?v=250327124627",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1076,
-        "_addedAt": "2026-11-23"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "_score": 142
   },
   {
     "id": "corendon-belnem-house-bonaire-bnbhb",
@@ -8362,7 +8186,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1180,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8416,8 +8240,8 @@ const trips = [
         "maand": "juni",
         "duur": 8,
         "airport": "AMS",
-        "prijs": 1462,
-        "_addedAt": "2026-12-07"
+        "prijs": 1397,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8478,7 +8302,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1190,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8524,13 +8348,6 @@ const trips = [
     "imageUrl": "https://images.corendonresources.com/L1E13140A5W0H0.jpg?v=260115073501",
     "affiliatePartner": "Corendon",
     "variants": [
-      {
-        "maand": "december",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1249,
-        "_addedAt": "2026-11-23"
-      },
       {
         "maand": "september",
         "duur": 8,
@@ -8581,8 +8398,8 @@ const trips = [
         "maand": "mei",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 1324,
-        "_addedAt": "2026-12-07"
+        "prijs": 1313,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8631,8 +8448,8 @@ const trips = [
         "maand": "juli",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 1009,
-        "_addedAt": "2026-12-04"
+        "prijs": 1059,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8680,8 +8497,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 681,
-        "_addedAt": "2026-12-07"
+        "prijs": 737,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8781,8 +8598,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 852,
-        "_addedAt": "2026-12-07"
+        "prijs": 936,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "december",
@@ -8846,32 +8663,30 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1909,
-        "_addedAt": "2026-12-07"
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 134
   },
   {
-    "id": "corendon-hilton-cabo-verde-sal-resort-cvhca",
-    "title": "Luxe resort Sal",
+    "id": "corendon-morabeza-cvmor",
+    "title": "Zonvakantie hotel Sal",
     "destination": "Sal, Kaapverdië",
-    "hotelName": "Hilton Cabo Verde Sal Resort",
+    "hotelName": "Morabeza",
     "sfeer": [
       "comfort",
-      "strand",
-      "resort"
+      "strand"
     ],
     "aanbieder": "Corendon",
     "boardType": "Ontbijt",
     "vluchtduur": "6u",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Luxe verblijf in Santa Maria, Kaapverdië — met spa & wellness",
+    "matchReason": "Zonvakantie in Santa Maria, Kaapverdië — met spa & wellness",
     "whyThisTrip": "Santa Maria strand, zoutpannen van Pedra de Lume en walvissen spotten. Kaapverdische zon het hele jaar door.",
     "tags": [
-      "5-sterren",
-      "luxe",
+      "4-sterren",
       "strand",
       "pool",
       "wellness",
@@ -8881,27 +8696,27 @@ const trips = [
       "wifi"
     ],
     "highlights": [
-      "5-sterren accommodatie",
+      "4-sterren accommodatie",
       "Gastwaardering: N.A.",
       "Logies en ontbijt",
       "Vlucht inbegrepen",
-      "Strand op 50m"
+      "Strand op 300m"
     ],
-    "description": "Zon, zee, strand.. met een cocktail in de hand! Hilton Cabo Verde Sal Resort staat garant voor een relaxte zonvakantie. Het resort beschikt over een prachtig beach restaurant met af en toe een DJ, comfortabele, ruime kamers, soft entertainment en een",
-    "imageUrl": "https://images.corendonresources.com/L1E9814A1W1024H684.jpg?v=250625082410",
+    "description": "Welkom in Hotel Morabeza! Hier verblijf je in het oudste hotel van Sal, met zo'n 60 jaar geschiedenis. Een plek vol karakter, authenticiteit en charme, waar de relaxte, laid-back sfeer van het eiland direct voelbaar is. Kleinschalig van opzet en",
+    "imageUrl": "https://images.corendonresources.com/L1E9817A1W1024H684.jpg?v=260831123223",
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
+        "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1241,
-        "_addedAt": "2026-11-23"
+        "prijs": 991,
+        "_addedAt": "2026-12-08"
       }
     ],
-    "prijsPeilDatum": "november 2026",
-    "tripDesc": "in Santa Maria, met ontbijt, 5-sterren.",
-    "_score": 130
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Santa Maria, met ontbijt, 4-sterren.",
+    "_score": 123
   },
   {
     "id": "corendon-dunas-de-sal-cvdun",
@@ -8947,8 +8762,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 785,
-        "_addedAt": "2026-12-07"
+        "prijs": 841,
+        "_addedAt": "2026-12-08"
       },
       {
         "maand": "december",
@@ -8963,55 +8778,6 @@ const trips = [
         "airport": "AMS",
         "prijs": 606,
         "_addedAt": "2026-11-30"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Santa Maria, met ontbijt, 4-sterren.",
-    "_score": 128
-  },
-  {
-    "id": "corendon-morabeza-cvmor",
-    "title": "Zonvakantie hotel Sal",
-    "destination": "Sal, Kaapverdië",
-    "hotelName": "Morabeza",
-    "sfeer": [
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "6u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Santa Maria, Kaapverdië — met spa & wellness",
-    "whyThisTrip": "Santa Maria strand, zoutpannen van Pedra de Lume en walvissen spotten. Kaapverdische zon het hele jaar door.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Logies en ontbijt",
-      "Vlucht inbegrepen",
-      "Strand op 300m"
-    ],
-    "description": "Welkom in Hotel Morabeza! Hier verblijf je in het oudste hotel van Sal, met zo'n 60 jaar geschiedenis. Een plek vol karakter, authenticiteit en charme, waar de relaxte, laid-back sfeer van het eiland direct voelbaar is. Kleinschalig van opzet en",
-    "imageUrl": "https://images.corendonresources.com/L1E9817A1W1024H684.jpg?v=260831123223",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 935,
-        "_addedAt": "2026-12-07"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9061,8 +8827,8 @@ const trips = [
         "maand": "mei",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 1189,
-        "_addedAt": "2026-12-07"
+        "prijs": 1151,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9108,18 +8874,11 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1506,
-        "_addedAt": "2026-11-23"
-      },
-      {
         "maand": "maart",
         "duur": 8,
         "airport": "AMS",
-        "prijs": 1645,
-        "_addedAt": "2026-12-07"
+        "prijs": 1621,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9168,8 +8927,8 @@ const trips = [
         "maand": "juni",
         "duur": 8,
         "airport": "AMS",
-        "prijs": 1390,
-        "_addedAt": "2026-12-07"
+        "prijs": 1366,
+        "_addedAt": "2026-12-08"
       }
     ],
     "prijsPeilDatum": "december 2026",
