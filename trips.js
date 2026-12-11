@@ -1,10 +1,10 @@
 // trips.js — Kiespret dataset
 // Automatisch gegenereerd door feed-parser/build-trips.js
-// Laatste update: 2026-12-10
+// Laatste update: 2026-12-11
 //
 // Handmatige trips (TUI/Sunweb): 0
-// Corendon feed-trips: 166 (gecureerd uit 2424)
-// Totaal: 166
+// Corendon feed-trips: 168 (gecureerd uit 2441)
+// Totaal: 168
 //
 // Scope: uitsluitend zonvakanties voor Nederlandse koppels 28–45
 // Curatie: 4+ sterren, rating ≥ 7.5, AMS/EIN, max 8/regio, max 25/land
@@ -62,7 +62,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 797,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "juli",
@@ -189,7 +189,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1080,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -243,7 +243,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1363,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -298,7 +298,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1333,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -359,7 +359,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 738,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -414,7 +414,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -526,7 +526,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1031,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -580,62 +580,11 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 794,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Hurghada-Stad, adults only, all-inclusive, 5-sterren, beoordeeld met een 8,0.",
-    "_score": 233
-  },
-  {
-    "id": "corendon-proteas-blu-resort-sspro",
-    "title": "Adults only resort Samos",
-    "destination": "Samos, Griekenland",
-    "hotelName": "Proteas Blu Resort",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "3u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only in Pythagorion, Griekenland — met privéstrand",
-    "whyThisTrip": "Pythagorio, bergwandelingen en rustige kiezelstranden. Klein en authentiek eiland voor koppels die drukte willen vermijden.",
-    "tags": [
-      "adults-only",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 9,1",
-      "Logies en ontbijt",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Je kunt in alle rust genieten van je vakantie in het Only Adult hotel Proteas Blu Resort. Dit resort biedt een uitgebreid aanbod aan luxe faciliteiten en diensten, waardoor je verblijf zo ontspannen en aangenaam mogelijk zal zijn. Je kunt in de drie ",
-    "imageUrl": "https://images.corendonresources.com/L1E8537A1W1024H684.jpg?v=250207155929",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 753,
-        "_addedAt": "2026-11-26"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
-    "tripDesc": "in Pythagorion, adults only, met ontbijt, 5-sterren, gastwaardering 9,1.",
     "_score": 233
   },
   {
@@ -681,7 +630,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 730,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -732,7 +681,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 780,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -792,7 +741,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 849,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -896,7 +845,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 709,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "april",
@@ -957,7 +906,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 755,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1009,7 +958,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 753,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1065,7 +1014,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 484,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1115,7 +1064,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1112,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1172,7 +1121,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1085,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1225,11 +1174,68 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 218
+  },
+  {
+    "id": "corendon-rhodos-horizon-blu-rhkip",
+    "title": "Adults only hotel Rhodos",
+    "destination": "Rhodos, Griekenland",
+    "hotelName": "Rhodos Horizon Blu",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ontbijt",
+    "vluchtduur": "3u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only in Rhodos-Stad, Griekenland — met spa & wellness",
+    "whyThisTrip": "Middeleeuwse oude stad, Lindos met zijn acropolis en lange zandstranden aan de oostkust. Cultuur en strand op loopafstand.",
+    "tags": [
+      "adults-only",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,9",
+      "Logies en ontbijt",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Het Only Adult Rhodos Horizon Blu (voorheen Kipriotis Hotel) heeft een ideale ligging, vlak bij het strand en op loopafstand van Rhodos-Stad. Het aparthotel biedt onder andere een buffetrestaurant, een heerlijk zwembad, een Spa Center en verzorgde ka",
+    "imageUrl": "https://images.corendonresources.com/L1E8997A1W1024H684.jpg?v=220521154746",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 498,
+        "_addedAt": "2026-12-11"
+      },
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "MST",
+        "prijs": 506,
+        "_addedAt": "2026-11-27"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Rhodos-Stad, adults only, met ontbijt, 4-sterren, gastwaardering 8,9.",
+    "_score": 217
   },
   {
     "id": "corendon-fly-go-casa-cook-samos-sscasf",
@@ -1274,7 +1280,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1372,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1331,7 +1337,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 578,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1385,7 +1391,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 718,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1442,7 +1448,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1287,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1497,7 +1503,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 746,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1595,65 +1601,12 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 684,
-        "_addedAt": "2026-12-10"
+        "prijs": 692,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Funchal, adults only, met ontbijt, 4-sterren, gastwaardering 9,2.",
-    "_score": 214
-  },
-  {
-    "id": "corendon-fly-go-lindos-grand-resort-spa-rhlgaf",
-    "title": "Adults only resort Rhodos",
-    "destination": "Rhodos, Griekenland",
-    "hotelName": "Fly & Go Lindos Grand Resort & Spa",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "3u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only in Lindos, Griekenland — met infinity pool",
-    "whyThisTrip": "Middeleeuwse oude stad, Lindos met zijn acropolis en lange zandstranden aan de oostkust. Cultuur en strand op loopafstand.",
-    "tripDesc": "in Lindos, adults only, met ontbijt, 5-sterren, beoordeeld met een 8,4.",
-    "tags": [
-      "adults-only",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,4",
-      "Logies en ontbijt",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Waarom een Fly & Go vakantie? * Gemak voorop: pakketreis met vlucht + deze accommodatie + huurauto * De verzekering voor je auto is geregeld * Vrijheid en avontuur: ontdek in je eigen tempo je vakantiebestemming Alvast sfeer proeven? Lees snel onze i",
-    "imageUrl": "https://images.corendonresources.com/L1E11722A5W0H0.jpg?v=260219073235",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 812,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 214
   },
   {
@@ -1702,6 +1655,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 667,
         "_addedAt": "2026-12-10"
+      },
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "RTM",
+        "prijs": 672,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1802,7 +1762,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 507,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "oktober",
@@ -1860,64 +1820,11 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1105,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 206
-  },
-  {
-    "id": "corendon-pickalbatros-sands-hotel-mssan",
-    "title": "All-inclusive resort Marsa Alam",
-    "destination": "Marsa Alam, Egypte",
-    "hotelName": "Pickalbatros Sands Hotel",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
-    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 9,7",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "Pickalbatros Sands Hotel is de perfecte vakantiebestemming waar luxe en avontuur samenkomen. Gelegen direct aan een prachtig privéstrand, biedt het resort alles wat je nodig hebt voor een onvergetelijk verblijf. Beleef veel plezier in het aquapark, m",
-    "imageUrl": "https://images.corendonresources.com/L1E12755A1W1024H684.jpg?v=251202114954",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 794,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 9,7.",
-    "_score": 202
   },
   {
     "id": "corendon-pickalbatros-villaggio-resort-mspvr",
@@ -1969,8 +1876,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 703,
-        "_addedAt": "2026-12-10"
+        "prijs": 689,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2019,7 +1926,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1145,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2073,12 +1980,65 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 910,
-        "_addedAt": "2026-12-10"
+        "prijs": 920,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 200
+  },
+  {
+    "id": "corendon-pickalbatros-sands-hotel-mssan",
+    "title": "All-inclusive resort Marsa Alam",
+    "destination": "Marsa Alam, Egypte",
+    "hotelName": "Pickalbatros Sands Hotel",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Marsa Alam, Egypte — met privéstrand",
+    "whyThisTrip": "Dugongs spotten, huisriffen om vanaf het strand te snorkelen en rustige baaien. Rode Zee zonder de drukte van Hurghada.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 9,7",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Pickalbatros Sands Hotel is de perfecte vakantiebestemming waar luxe en avontuur samenkomen. Gelegen direct aan een prachtig privéstrand, biedt het resort alles wat je nodig hebt voor een onvergetelijk verblijf. Beleef veel plezier in het aquapark, m",
+    "imageUrl": "https://images.corendonresources.com/L1E12755A1W1024H684.jpg?v=251202114954",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 812,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "all-inclusive, 5-sterren, gastwaardering 9,7.",
+    "_score": 197
   },
   {
     "id": "corendon-belcekiz-beach-febeb",
@@ -2125,7 +2085,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 561,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2180,7 +2140,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 681,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2230,7 +2190,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 633,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2284,7 +2244,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 482,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2338,7 +2298,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 947,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2392,8 +2352,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1071,
-        "_addedAt": "2026-12-10"
+        "prijs": 1021,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2447,8 +2407,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1649,
-        "_addedAt": "2026-12-10"
+        "prijs": 1623,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2500,7 +2460,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 844,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2554,7 +2514,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 666,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "mei",
@@ -2622,7 +2582,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2676,7 +2636,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 697,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2725,13 +2685,6 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 699,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
@@ -2743,7 +2696,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 452,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "april",
@@ -2800,7 +2753,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 640,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2849,11 +2802,73 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 626,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 193
+  },
+  {
+    "id": "corendon-mitsis-ramira-beach-hotel-komrm",
+    "title": "Ultra all-inclusive resort Kos",
+    "destination": "Kos, Griekenland",
+    "hotelName": "Mitsis Ramira Beach Hotel",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Kos-Stad Psalidi, Griekenland — met privéstrand",
+    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,7",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Aan de voet van de berg Dikeos en vlak bij het bruisende Kos-Stad ligt Mitsis Ramira Beach Hotel. Dé plek om je vakantie in stijl te vieren. Het Blue Flag-strand ligt op loopafstand en met het Ultra All Inclusive concept op 5-sterrenniveau kom je hie",
+    "imageUrl": "https://images.corendonresources.com/L1E10372A1W1024H684.jpg?v=260713120236",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 605,
+        "_addedAt": "2026-12-04"
+      },
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "RTM",
+        "prijs": 655,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Kos-Stad Psalidi, all-inclusive, 5-sterren, gastwaardering 8,7.",
+    "_score": 192
   },
   {
     "id": "corendon-ali-bey-club-siabc",
@@ -2901,7 +2916,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 800,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2955,7 +2970,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 532,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3010,7 +3025,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 631,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3066,7 +3081,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 773,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -3125,8 +3140,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 653,
-        "_addedAt": "2026-12-10"
+        "prijs": 640,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3181,7 +3196,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 681,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3233,7 +3248,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 723,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "mei",
@@ -3301,7 +3316,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 690,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "oktober",
@@ -3361,7 +3376,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 516,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3416,7 +3431,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 730,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3467,7 +3482,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 831,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "april",
@@ -3527,7 +3542,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 632,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -3586,7 +3601,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 678,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3642,7 +3657,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 563,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3699,7 +3714,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 439,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3755,7 +3770,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 529,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -3815,7 +3830,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 578,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -3875,7 +3890,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 622,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -3887,6 +3902,59 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Turgutreis, all-inclusive, 5-sterren, beoordeeld met een 8,2.",
+    "_score": 187
+  },
+  {
+    "id": "corendon-barcel-royal-beach-vabar",
+    "title": "All-inclusive resort Sunny Beach",
+    "destination": "Sunny Beach, Bulgarije",
+    "hotelName": "Barceló Royal Beach",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
+    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
+    "tripDesc": "all-inclusive, 5-sterren, beoordeeld met een 8,2.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,2",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 50m"
+    ],
+    "description": "Barcelo Royal Beach is een prachtig 5-sterren hotel met alle luxe en comfort die je gewend bent van de Barcelo keten. Al bij binnenkomst zul je verrast zijn over de stijlvolle inrichting en ontspannen sfeer. Geniet!",
+    "imageUrl": "https://images.corendonresources.com/L1E2790A1W1024H684.jpg?v=251009165940",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 760,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
     "_score": 187
   },
   {
@@ -3934,7 +4002,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3990,7 +4058,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 613,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4043,7 +4111,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 833,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "oktober",
@@ -4103,7 +4171,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 666,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -4160,11 +4228,64 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 671,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 185
+  },
+  {
+    "id": "corendon-sentido-neptun-beach-vanep",
+    "title": "All-inclusive hotel Sunny Beach",
+    "destination": "Sunny Beach, Bulgarije",
+    "hotelName": "Sentido Neptun Beach",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u45",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
+    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
+    "tripDesc": "all-inclusive, 4-sterren, gastwaardering 9,2.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 9,2",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 500m"
+    ],
+    "description": "Gelegen in het hart van Sunny Beach met fantastisch uitzicht over de baai van Nessebar vind je Sentido Neptun Beach. In dit resort is het All Inclusive genieten voor jong en oud. Het hotel beschikt over ruime en moderne kamers die van alle gemakken z",
+    "imageUrl": "https://images.corendonresources.com/L1E10143A1W1024H684.jpg?v=260223154053",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 756,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 184
   },
   {
     "id": "corendon-tusan-beach-kutub",
@@ -4216,7 +4337,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 642,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4269,16 +4390,9 @@ const trips = [
       {
         "maand": "oktober",
         "duur": 7,
-        "airport": "EIN",
-        "prijs": 734,
-        "_addedAt": "2026-11-26"
-      },
-      {
-        "maand": "oktober",
-        "duur": 7,
         "airport": "AMS",
-        "prijs": 735,
-        "_addedAt": "2026-12-10"
+        "prijs": 733,
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "september",
@@ -4337,60 +4451,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 423,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 182
-  },
-  {
-    "id": "corendon-barcel-royal-beach-vabar",
-    "title": "All-inclusive resort Sunny Beach",
-    "destination": "Sunny Beach, Bulgarije",
-    "hotelName": "Barceló Royal Beach",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
-    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
-    "tripDesc": "all-inclusive, 5-sterren, beoordeeld met een 8,2.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,2",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 50m"
-    ],
-    "description": "Barcelo Royal Beach is een prachtig 5-sterren hotel met alle luxe en comfort die je gewend bent van de Barcelo keten. Al bij binnenkomst zul je verrast zijn over de stijlvolle inrichting en ontspannen sfeer. Geniet!",
-    "imageUrl": "https://images.corendonresources.com/L1E2790A1W1024H684.jpg?v=251009165940",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 810,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4440,8 +4501,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 749,
-        "_addedAt": "2026-12-10"
+        "prijs": 699,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4543,64 +4604,11 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 712,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "all-inclusive, 4-sterren, gastwaardering 8,7.",
-    "_score": 179
-  },
-  {
-    "id": "corendon-sentido-neptun-beach-vanep",
-    "title": "All-inclusive hotel Sunny Beach",
-    "destination": "Sunny Beach, Bulgarije",
-    "hotelName": "Sentido Neptun Beach",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "2u45",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Sunny Beach, Bulgarije — met spa & wellness",
-    "whyThisTrip": "Lang zandstrand aan de Zwarte Zee, betaalbare restaurants en een levendig uitgaansleven. Meeste waar voor je geld.",
-    "tripDesc": "all-inclusive, 4-sterren, gastwaardering 9,2.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,2",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 500m"
-    ],
-    "description": "Gelegen in het hart van Sunny Beach met fantastisch uitzicht over de baai van Nessebar vind je Sentido Neptun Beach. In dit resort is het All Inclusive genieten voor jong en oud. Het hotel beschikt over ruime en moderne kamers die van alle gemakken z",
-    "imageUrl": "https://images.corendonresources.com/L1E10143A1W1024H684.jpg?v=260223154053",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 806,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 179
   },
   {
@@ -4649,7 +4657,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 940,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4701,7 +4709,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 717,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4752,7 +4760,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 752,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4805,8 +4813,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 703,
-        "_addedAt": "2026-12-10"
+        "prijs": 689,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4853,13 +4861,6 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 524,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "maart",
         "duur": 6,
         "airport": "AMS",
@@ -4878,7 +4879,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 441,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4930,7 +4931,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 739,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "maart",
@@ -4990,12 +4991,65 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 733,
-        "_addedAt": "2026-12-10"
+        "prijs": 683,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 174
+  },
+  {
+    "id": "corendon-melia-dunas-beach-resort-cvmed",
+    "title": "All-inclusive resort Sal",
+    "destination": "Sal, Kaapverdië",
+    "hotelName": "Melia Dunas Beach Resort",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "6u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Santa Maria, Kaapverdië — direct aan zee",
+    "whyThisTrip": "Santa Maria strand, zoutpannen van Pedra de Lume en walvissen spotten. Kaapverdische zon het hele jaar door.",
+    "tripDesc": "in Santa Maria, all-inclusive, 5-sterren, gastwaardering 8,8.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,8",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "4 buitenzwembad(en)"
+    ],
+    "description": "Melia Dunas Beach Resort is een prachtig, ruim opgezet en goed uitgerust 5-sterrenhotel op het eiland Sal in Kaapverdië. Het resort is het grootste op het eiland Sal en ligt direct aan het strand, waar je heerlijk kunt ontspannen met uitzicht op de A",
+    "imageUrl": "https://images.corendonresources.com/L1E13326A1W1024H684.jpg?v=260930094652",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 1048,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 173
   },
   {
     "id": "corendon-fly-go-taimar-hotel-futaif",
@@ -5037,18 +5091,11 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 831,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
         "prijs": 829,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5100,7 +5147,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 538,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "maart",
@@ -5159,7 +5206,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 692,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5210,7 +5257,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 885,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5261,7 +5308,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 669,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5312,8 +5359,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 655,
-        "_addedAt": "2026-12-10"
+        "prijs": 649,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5364,8 +5411,8 @@ const trips = [
         "maand": "oktober",
         "duur": 7,
         "airport": "EIN",
-        "prijs": 797,
-        "_addedAt": "2026-12-10"
+        "prijs": 791,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5416,7 +5463,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 733,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "april",
@@ -5482,8 +5529,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 810,
-        "_addedAt": "2026-12-10"
+        "prijs": 801,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5535,8 +5582,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 864,
-        "_addedAt": "2026-12-10"
+        "prijs": 873,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5589,7 +5636,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 843,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5641,7 +5688,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1037,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5696,7 +5743,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 882,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5747,7 +5794,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 716,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5800,7 +5847,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 866,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5850,7 +5897,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 749,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5894,7 +5941,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 579,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5990,8 +6037,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 933,
-        "_addedAt": "2026-12-10"
+        "prijs": 941,
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "maart",
@@ -6050,7 +6097,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 772,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6102,7 +6149,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1375,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6156,7 +6203,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2229,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6212,7 +6259,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1356,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6266,7 +6313,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1569,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6316,18 +6363,11 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "mei",
-        "duur": 6,
-        "airport": "AMS",
-        "prijs": 1502,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "juni",
         "duur": 6,
         "airport": "AMS",
         "prijs": 1500,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6385,7 +6425,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 652,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6433,7 +6473,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6489,7 +6529,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2179,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6539,7 +6579,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 882,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6594,7 +6634,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1387,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6645,7 +6685,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 642,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6691,8 +6731,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 534,
-        "_addedAt": "2026-12-10"
+        "prijs": 542,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6741,8 +6781,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 807,
-        "_addedAt": "2026-12-10"
+        "prijs": 813,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6794,7 +6834,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 970,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6843,7 +6883,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1008,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "juli",
@@ -6901,7 +6941,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 696,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6958,7 +6998,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 944,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7009,7 +7049,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 822,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7071,64 +7111,10 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 2120,
-        "_addedAt": "2026-12-09"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
-    "_score": 158
-  },
-  {
-    "id": "corendon-van-der-valk-plaza-royal-residence-bonaire-bnvpi",
-    "title": "All-inclusive hotel Kralendijk",
-    "destination": "Kralendijk, Bonaire",
-    "hotelName": "Van der Valk Plaza Royal Residence Bonaire",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort",
-      "actief"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "9u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Kralendijk, Bonaire — met privéstrand",
-    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
-    "tripDesc": "all-inclusive, 4-sterren, gastwaardering 9,0.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,0",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "Maak kennis met Van der Valk Plaza Royal Residence Bonaire. Dit luxe, ruim opgezette 4-sterrenresort, direct aan de azuurblauwe Caribische Zee, is mateloos populair en een waar vakantieparadijs voor zon-, zee-, strand- en watersportliefhebbers. Je ve",
-    "imageUrl": "https://images.corendonresources.com/L1E9790A1W1024H684.jpg?v=260625110233",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1939,
-        "_addedAt": "2026-11-26"
-      }
-    ],
-    "prijsPeilDatum": "november 2026",
     "_score": 158
   },
   {
@@ -7178,7 +7164,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1082,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7230,7 +7216,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 987,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7281,7 +7267,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1105,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7336,8 +7322,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 879,
-        "_addedAt": "2026-12-10"
+        "prijs": 881,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7402,7 +7388,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 876,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7511,7 +7497,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 873,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7583,7 +7569,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 877,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7642,7 +7628,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 646,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7692,7 +7678,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 268,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7742,7 +7728,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 429,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7796,8 +7782,8 @@ const trips = [
         "maand": "maart",
         "duur": 7,
         "airport": "MST",
-        "prijs": 484,
-        "_addedAt": "2026-12-10"
+        "prijs": 489,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7849,66 +7835,11 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1145,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 144
-  },
-  {
-    "id": "corendon-h10-taburiente-playa-hotel-lphta",
-    "title": "Zonvakantie hotel La Palma",
-    "destination": "La Palma, Spanje",
-    "hotelName": "H10 Taburiente Playa Hotel",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "2u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Los Cancajos, Spanje",
-    "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Logies en ontbijt",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "H10 Taburiente Playa Hotel is zo'n plek waar je vakantie meteen op de rails staat. Je verblijft comfortabel en praktisch, waardoor je snel kunt schakelen tussen relaxen en eropuit gaan. La Palma is een eiland dat je uitnodigt om te bewegen, te kijken",
-    "imageUrl": "https://images.corendonresources.com/L1E13982A1W1024H684.jpg?v=260226134949",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 770,
-        "_addedAt": "2026-11-26"
-      },
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 837,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Los Cancajos, met ontbijt, 4-sterren.",
-    "_score": 143
   },
   {
     "id": "corendon-las-olas-lpola",
@@ -7944,13 +7875,6 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 572,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "maart",
         "duur": 7,
         "airport": "AMS",
@@ -7969,7 +7893,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 443,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8022,7 +7946,56 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 657,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 143
+  },
+  {
+    "id": "corendon-melia-la-palma-lpmel",
+    "title": "Zonvakantie hotel La Palma",
+    "destination": "La Palma, Spanje",
+    "hotelName": "Melia La Palma",
+    "sfeer": [
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ontbijt",
+    "vluchtduur": "2u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Puerto Naos, Spanje",
+    "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
+    "tripDesc": "in Puerto Naos, met ontbijt, 4-sterren.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "Logies en ontbijt",
+      "Vlucht inbegrepen",
+      "Strand op 100m"
+    ],
+    "description": "Meliá La Palma is zo'n hotel waar je niet hoeft te “wennen”. Je stapt binnen en denkt: oké, dit zit goed. Verzorgd, comfortabel en met dat bekende Meliá sausje waardoor je net iets sneller ontspant. Ideaal als jij je vakantie graag simpel houdt: een ",
+    "imageUrl": "https://images.corendonresources.com/L1E13936A1W1024H684.jpg?v=260217100735",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 673,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8069,7 +8042,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 650,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8114,13 +8087,6 @@ const trips = [
     "affiliatePartner": "Corendon",
     "variants": [
       {
-        "maand": "december",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1225,
-        "_addedAt": "2026-11-26"
-      },
-      {
         "maand": "juni",
         "duur": 8,
         "airport": "AMS",
@@ -8132,7 +8098,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1180,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8180,7 +8146,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1397,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8241,7 +8207,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1190,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8291,7 +8257,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1159,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8341,7 +8307,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1030,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8391,7 +8357,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 930,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8441,8 +8407,8 @@ const trips = [
         "maand": "september",
         "duur": 8,
         "airport": "AMS",
-        "prijs": 1563,
-        "_addedAt": "2026-12-07"
+        "prijs": 1539,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8488,7 +8454,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1313,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8538,7 +8504,58 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1059,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 137
+  },
+  {
+    "id": "corendon-grand-windsock-dive-beach-resort-bngrw",
+    "title": "Zonvakantie hotel Kralendijk",
+    "destination": "Kralendijk, Bonaire",
+    "hotelName": "Grand Windsock Dive & Beach Resort",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "resort",
+      "actief",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "9u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Kralendijk, Bonaire — vlakbij het centrum",
+    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
+    "tripDesc": "4-sterren, gastwaardering 8,9.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,9",
+      "Logies",
+      "Vlucht inbegrepen",
+      "Strand op 250m"
+    ],
+    "description": "Beleef luxe en ontspanning bij Grand Windsock Dive & Beach Resort, een stijlvol resort vlakbij het centrum van Kralendijk. Kies uit moderne appartementen of ruime privévilla's, waarvan sommige zelfs een eigen zwembad op het terras hebben. Neem een du",
+    "imageUrl": "https://images.corendonresources.com/L1E13139A1W1024H684.jpg?v=250327124627",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "maart",
+        "duur": 8,
+        "airport": "AMS",
+        "prijs": 1314,
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8587,7 +8604,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 737,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8638,7 +8655,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1032,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8688,7 +8705,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 936,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "december",
@@ -8752,7 +8769,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1909,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8802,11 +8819,113 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1334,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 133
+  },
+  {
+    "id": "corendon-resort-bonaire-bnrsb",
+    "title": "Zonvakantie hotel Kralendijk",
+    "destination": "Kralendijk, Bonaire",
+    "hotelName": "Resort Bonaire",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "resort",
+      "actief",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "9u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Kralendijk, Bonaire",
+    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
+    "tripDesc": "4-sterren, beoordeeld met een 8,0.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "snorkelen",
+      "wifi",
+      "wandelen"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,0",
+      "Logies",
+      "Vlucht inbegrepen",
+      "Strand op 750m"
+    ],
+    "description": "Resort Bonaire is de perfecte uitvalsbasis om het eiland te ontdekken én om heerlijk tot rust te komen. Of je nu op avontuur gaat over het eiland of liever relaxt op een ligbedje aan het zwembad: hier heb je alles binnen handbereik. Het grote zonnete",
+    "imageUrl": "https://images.corendonresources.com/L1E12415A1W1024H684.jpg?v=260706074530",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "maart",
+        "duur": 8,
+        "airport": "AMS",
+        "prijs": 1061,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 133
+  },
+  {
+    "id": "corendon-fly-go-resort-bonaire-bnrsbf",
+    "title": "Zonvakantie hotel Kralendijk",
+    "destination": "Kralendijk, Bonaire",
+    "hotelName": "Fly & Go Resort Bonaire",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "resort",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "9u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Kralendijk, Bonaire",
+    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
+    "tripDesc": "4-sterren, beoordeeld met een 7,9.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 7,9",
+      "Logies",
+      "Vlucht inbegrepen",
+      "Strand op 750m"
+    ],
+    "description": "Resort Bonaire biedt de ideale setting om het eiland Bonaire te verkennen en diverse activiteiten te ondernemen. Of je nu de omgeving wilt verkennen of gewoon wilt ontspannen op een ligbedje bij het zwembad, hier vind je alles wat je nodig hebt voor ",
+    "imageUrl": "https://images.corendonresources.com/L1E12557A5W0H0.jpg?v=260706074743",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "juni",
+        "duur": 8,
+        "airport": "AMS",
+        "prijs": 1270,
+        "_addedAt": "2026-12-11"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 127
   },
   {
     "id": "corendon-morabeza-cvmor",
@@ -8850,7 +8969,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 991,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8902,7 +9021,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 841,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       },
       {
         "maand": "december",
@@ -8960,7 +9079,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1151,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9010,60 +9129,11 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1621,
-        "_addedAt": "2026-12-10"
+        "_addedAt": "2026-12-11"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "4-sterren, gastwaardering 8,7.",
-    "_score": 118
-  },
-  {
-    "id": "corendon-fly-go-eden-beach-resort-bnedef",
-    "title": "Zonvakantie hotel Kralendijk",
-    "destination": "Kralendijk, Bonaire",
-    "hotelName": "Fly & Go Eden Beach Resort",
-    "sfeer": [
-      "strand",
-      "rustig",
-      "resort",
-      "avontuur"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "9u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Kralendijk, Bonaire — met privéstrand",
-    "whyThisTrip": "Bonaire's huisriffen, flamingo's bij Gotomeer en windsurfen op Lac Bay. Het rustigste ABC-eiland.",
-    "tripDesc": "3-sterren.",
-    "tags": [
-      "3-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "Gastwaardering: N.A.",
-      "Logies",
-      "Vlucht inbegrepen",
-      "Strand op 300m"
-    ],
-    "description": "Eden Beach Resort is een fijne keuze voor reizigers die ontspannen aan zee graag combineren met het ontdekken van Bonaire. De sfeer is ongedwongen en het Caribische buitenleven speelt hier de hoofdrol. Je wandelt gemakkelijk richting het strand, zoek",
-    "imageUrl": "https://images.corendonresources.com/L1E12675A5W0H0.jpg?v=261130113513",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "juni",
-        "duur": 8,
-        "airport": "AMS",
-        "prijs": 1366,
-        "_addedAt": "2026-12-10"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 118
   }
 ];
