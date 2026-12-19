@@ -1,9 +1,9 @@
 // trips.js — Kiespret dataset
 // Automatisch gegenereerd door feed-parser/build-trips.js
-// Laatste update: 2026-12-18
+// Laatste update: 2026-12-19
 //
 // Handmatige trips (TUI/Sunweb): 0
-// Corendon feed-trips: 172 (gecureerd uit 2561)
+// Corendon feed-trips: 172 (gecureerd uit 2562)
 // Totaal: 172
 //
 // Scope: uitsluitend zonvakanties voor Nederlandse koppels 28–45
@@ -76,7 +76,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 682,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -138,7 +138,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 655,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -197,18 +197,11 @@ const trips = [
         "_addedAt": "2026-12-16"
       },
       {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 1033,
-        "_addedAt": "2026-12-04"
-      },
-      {
         "maand": "januari",
         "duur": 5,
         "airport": "AMS",
         "prijs": 846,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -272,7 +265,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 1072,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -333,7 +326,7 @@ const trips = [
         "duur": 3,
         "airport": "EIN",
         "prijs": 847,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -395,7 +388,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 963,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -463,7 +456,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 435,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -518,7 +511,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -582,11 +575,66 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 699,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 237
+  },
+  {
+    "id": "corendon-sunrise-meraki-resort-ssh-shmki",
+    "title": "Adults only resort Sharm el Sheikh",
+    "destination": "Sharm el Sheikh, Egypte",
+    "hotelName": "Sunrise Meraki Resort SSH",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "5u",
+    "adultsOnly": true,
+    "audience": "couples",
+    "matchReason": "Adults only all-inclusive in Sharks Bay, Egypte — met privéstrand",
+    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
+    "tripDesc": "in Sharks Bay, adults only, all-inclusive, 5-sterren, gastwaardering 8,6.",
+    "tags": [
+      "adults-only",
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 8,6",
+      "All Inclusive",
+      "Adults only",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Sunrise Meraki Resort SSH biedt een uniek authentieke bohemienachtige sfeer. Het resort ligt direct aan het strand en bij de wereldberoemde duiklocatie Ras Nasrani in Sharks Bay. Na'ama Bay ligt op ongeveer een kwartiertje rijafstand. Hier vind je ee",
+    "imageUrl": "https://images.corendonresources.com/L1E11423A1W1024H684.jpg?v=261126121722",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "januari",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 980,
+        "_addedAt": "2026-12-19"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "_score": 236
   },
   {
     "id": "corendon-caves-beach-resort-hucav",
@@ -643,7 +691,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 669,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -700,7 +748,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 443,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -755,76 +803,14 @@ const trips = [
       },
       {
         "maand": "september",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 770,
-        "_addedAt": "2026-12-04"
-      },
-      {
-        "maand": "september",
         "duur": 3,
         "airport": "EIN",
         "prijs": 572,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "tripDesc": "in Agios Sostis, adults only, all-inclusive, 4-sterren, gastwaardering 8,8.",
-    "_score": 231
-  },
-  {
-    "id": "corendon-sunrise-meraki-resort-ssh-shmki",
-    "title": "Adults only resort Sharm el Sheikh",
-    "destination": "Sharm el Sheikh, Egypte",
-    "hotelName": "Sunrise Meraki Resort SSH",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "5u",
-    "adultsOnly": true,
-    "audience": "couples",
-    "matchReason": "Adults only all-inclusive in Sharks Bay, Egypte — met privéstrand",
-    "whyThisTrip": "Ras Mohammed-koraalriffen, duiken en snorkelen in de Rode Zee. Woestijn ontmoet onderwaterwereld.",
-    "tripDesc": "in Sharks Bay, adults only, all-inclusive, 5-sterren, gastwaardering 8,6.",
-    "tags": [
-      "adults-only",
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,6",
-      "All Inclusive",
-      "Adults only",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Sunrise Meraki Resort SSH biedt een uniek authentieke bohemienachtige sfeer. Het resort ligt direct aan het strand en bij de wereldberoemde duiklocatie Ras Nasrani in Sharks Bay. Na'ama Bay ligt op ongeveer een kwartiertje rijafstand. Hier vind je ee",
-    "imageUrl": "https://images.corendonresources.com/L1E11423A1W1024H684.jpg?v=261126121722",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "januari",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 1299,
-        "_addedAt": "2026-12-18"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
     "_score": 231
   },
   {
@@ -880,7 +866,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 578,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -940,7 +926,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 568,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1005,7 +991,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 418,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1059,7 +1045,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 746,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1118,7 +1104,7 @@ const trips = [
         "duur": 3,
         "airport": "MST",
         "prijs": 476,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1174,7 +1160,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 682,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1231,7 +1217,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1085,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1291,7 +1277,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 676,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1352,8 +1338,8 @@ const trips = [
         "maand": "januari",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 1123,
-        "_addedAt": "2026-12-18"
+        "prijs": 1107,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1406,7 +1392,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1462,7 +1448,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 739,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1523,7 +1509,7 @@ const trips = [
         "duur": 3,
         "airport": "MST",
         "prijs": 473,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1580,7 +1566,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1287,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1642,7 +1628,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 450,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1690,8 +1676,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 668,
-        "_addedAt": "2026-12-18"
+        "prijs": 673,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1752,7 +1738,7 @@ const trips = [
         "duur": 3,
         "airport": "MST",
         "prijs": 522,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1818,7 +1804,7 @@ const trips = [
         "duur": 3,
         "airport": "RTM",
         "prijs": 427,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1874,7 +1860,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 371,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1931,7 +1917,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 420,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -1984,18 +1970,11 @@ const trips = [
         "_addedAt": "2026-12-16"
       },
       {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 491,
-        "_addedAt": "2026-12-04"
-      },
-      {
         "maand": "maart",
         "duur": 3,
         "airport": "AMS",
         "prijs": 340,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2053,7 +2032,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1109,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2101,7 +2080,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 997,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2159,8 +2138,8 @@ const trips = [
         "maand": "maart",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 727,
-        "_addedAt": "2026-12-18"
+        "prijs": 706,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2217,8 +2196,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 653,
-        "_addedAt": "2026-12-18"
+        "prijs": 688,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2278,7 +2257,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 611,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2340,7 +2319,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 539,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2391,7 +2370,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 561,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2446,7 +2425,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 681,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2503,7 +2482,7 @@ const trips = [
         "duur": 3,
         "airport": "MST",
         "prijs": 429,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2557,7 +2536,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 482,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2611,7 +2590,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 947,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2666,7 +2645,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1019,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2727,8 +2706,8 @@ const trips = [
         "maand": "april",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 1293,
-        "_addedAt": "2026-12-18"
+        "prijs": 1335,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2787,7 +2766,7 @@ const trips = [
         "duur": 3,
         "airport": "RTM",
         "prijs": 549,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2849,7 +2828,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 483,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2902,7 +2881,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 666,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "mei",
@@ -2910,13 +2889,6 @@ const trips = [
         "airport": "AMS",
         "prijs": 687,
         "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 575,
-        "_addedAt": "2026-12-04"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -2970,7 +2942,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3031,7 +3003,7 @@ const trips = [
         "duur": 4,
         "airport": "MST",
         "prijs": 512,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3085,7 +3057,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 724,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3142,7 +3114,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 414,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3191,7 +3163,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 596,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3253,80 +3225,11 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 479,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 193
-  },
-  {
-    "id": "corendon-mitsis-ramira-beach-hotel-komrm",
-    "title": "Ultra all-inclusive resort Kos",
-    "destination": "Kos, Griekenland",
-    "hotelName": "Mitsis Ramira Beach Hotel",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "avontuur"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ultra all-inclusive",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Ultra all-inclusive in Kos-Stad Psalidi, Griekenland — met privéstrand",
-    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
-    "tags": [
-      "allinclusive",
-      "ultra-allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,7",
-      "Ultra All Inclusive",
-      "Vlucht inbegrepen",
-      "2 buitenzwembad(en)"
-    ],
-    "description": "Aan de voet van de berg Dikeos en vlak bij het bruisende Kos-Stad ligt Mitsis Ramira Beach Hotel. Dé plek om je vakantie in stijl te vieren. Het Blue Flag-strand ligt op loopafstand en met het Ultra All Inclusive concept op 5-sterrenniveau kom je hie",
-    "imageUrl": "https://images.corendonresources.com/L1E10372A1W1024H684.jpg?v=260713120236",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 605,
-        "_addedAt": "2026-12-04"
-      },
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 655,
-        "_addedAt": "2026-12-16"
-      },
-      {
-        "maand": "april",
-        "duur": 4,
-        "airport": "RTM",
-        "prijs": 507,
-        "_addedAt": "2026-12-18"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Kos-Stad Psalidi, all-inclusive, 5-sterren, gastwaardering 8,7.",
-    "_score": 192
   },
   {
     "id": "corendon-ali-bey-club-siabc",
@@ -3374,7 +3277,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 800,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3428,7 +3331,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 532,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3491,18 +3394,11 @@ const trips = [
         "_addedAt": "2026-12-16"
       },
       {
-        "maand": "april",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 821,
-        "_addedAt": "2026-12-04"
-      },
-      {
         "maand": "maart",
         "duur": 3,
         "airport": "AMS",
         "prijs": 473,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3557,7 +3453,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 623,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3613,14 +3509,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 773,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 661,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3672,8 +3561,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 658,
-        "_addedAt": "2026-12-17"
+        "prijs": 638,
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "maart",
@@ -3685,6 +3574,67 @@ const trips = [
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 192
+  },
+  {
+    "id": "corendon-pelagos-suites-hotel-spa-kopeg",
+    "title": "All-inclusive resort Kos",
+    "destination": "Kos, Griekenland",
+    "hotelName": "Pelagos Suites Hotel & Spa",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "rustig",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Kos-Stad Lambi, Griekenland — met privéstrand",
+    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
+    "tags": [
+      "allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: 9,1",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 100m"
+    ],
+    "description": "Dompel je onder in de luxe van het 5 sterren Pelagos Suites Hotel & Spa, waar kwaliteit, gastvrijheid en een perfect serviceniveau naadloos samenkomen. Vanaf het moment dat je binnenstapt, doet het personeel er alles aan om je een onvergetelijke vaka",
+    "imageUrl": "https://images.corendonresources.com/L1E9442A1W1024H684.jpg?v=260226113212",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 885,
+        "_addedAt": "2026-12-16"
+      },
+      {
+        "maand": "april",
+        "duur": 3,
+        "airport": "AMS",
+        "prijs": 483,
+        "_addedAt": "2026-12-19"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Kos-Stad Lambi, all-inclusive, 5-sterren, gastwaardering 9,1.",
+    "_score": 191
   },
   {
     "id": "corendon-sunrise-diamond-beach-resort-grand-select-shsdb",
@@ -3735,7 +3685,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 645,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3787,7 +3737,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 723,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "mei",
@@ -3795,13 +3745,6 @@ const trips = [
         "airport": "AMS",
         "prijs": 738,
         "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 649,
-        "_addedAt": "2026-12-04"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3855,7 +3798,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 690,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "oktober",
@@ -3915,7 +3858,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 516,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -3970,7 +3913,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 722,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4021,7 +3964,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 831,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "april",
@@ -4081,14 +4024,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 679,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 639,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4140,7 +4076,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 712,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4196,7 +4132,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 545,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4246,7 +4182,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 439,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4302,14 +4238,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 509,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 512,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4365,11 +4294,11 @@ const trips = [
         "_addedAt": "2026-12-18"
       },
       {
-        "maand": "september",
-        "duur": 7,
+        "maand": "mei",
+        "duur": 4,
         "airport": "AMS",
-        "prijs": 567,
-        "_addedAt": "2026-12-04"
+        "prijs": 525,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4422,14 +4351,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 613,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 611,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4483,7 +4405,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 752,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4534,7 +4456,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4590,7 +4512,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 585,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4643,7 +4565,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 833,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "oktober",
@@ -4703,14 +4625,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 666,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 647,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4760,7 +4675,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 664,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4813,7 +4728,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 746,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4869,7 +4784,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 642,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4924,14 +4839,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 733,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 569,
-        "_addedAt": "2026-12-04"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -4983,7 +4891,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 413,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5034,7 +4942,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 689,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5084,7 +4992,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 705,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5137,7 +5045,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 930,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5189,7 +5097,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 717,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5249,11 +5157,69 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 405,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 177
+  },
+  {
+    "id": "corendon-hl-sahara-playa-plshr",
+    "title": "All-inclusive hotel Gran Canaria",
+    "destination": "Gran Canaria, Spanje",
+    "hotelName": "HL Sahara Playa",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "2u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Playa del Ingles, Spanje — met spa & wellness",
+    "whyThisTrip": "Duinen van Maspalomas, het koloniale Vegueta in Las Palmas en bergdorpjes in het binnenland. Mini-continent.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,4",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "2 buitenzwembad(en)"
+    ],
+    "description": "Het kleinschalig resort HL Sahara Playa heeft een ideale ligging, vlak bij het strand en in Playa del Inglés. De winkelcentra Yumbo, Kasbah en Cita liggen op loopafstand, hier vind je tal van winkels en uitgaansgelegenheden. HL Sahara Playa beschikt ",
+    "imageUrl": "https://images.corendonresources.com/L1E11018A1W1024H684.jpg?v=260612111713",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "april",
+        "duur": 13,
+        "airport": "AMS",
+        "prijs": 517,
+        "_addedAt": "2026-12-07"
+      },
+      {
+        "maand": "juni",
+        "duur": 5,
+        "airport": "AMS",
+        "prijs": 631,
+        "_addedAt": "2026-12-19"
+      }
+    ],
+    "prijsPeilDatum": "december 2026",
+    "tripDesc": "in Playa del Ingles, all-inclusive, 4-sterren, beoordeeld met een 8,4.",
+    "_score": 176
   },
   {
     "id": "corendon-festa-panorama-vafes",
@@ -5307,7 +5273,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 698,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5358,7 +5324,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 745,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "maart",
@@ -5426,7 +5392,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 680,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5485,8 +5451,8 @@ const trips = [
         "maand": "januari",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 964,
-        "_addedAt": "2026-12-18"
+        "prijs": 948,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5536,7 +5502,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 836,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5594,8 +5560,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1303,
-        "_addedAt": "2026-12-18"
+        "prijs": 1218,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5653,7 +5619,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 541,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5705,7 +5671,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 692,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5756,7 +5722,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 929,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5807,7 +5773,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 664,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5859,7 +5825,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 649,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5911,7 +5877,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 791,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -5962,7 +5928,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 740,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "maart",
@@ -6022,7 +5988,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 843,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6074,7 +6040,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 1037,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6129,7 +6095,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 882,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6187,7 +6153,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 765,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6240,7 +6206,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 910,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6286,8 +6252,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 796,
-        "_addedAt": "2026-12-18"
+        "prijs": 793,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6344,7 +6310,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 695,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6395,7 +6361,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 579,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6448,7 +6414,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1460,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6491,8 +6457,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 918,
-        "_addedAt": "2026-12-18"
+        "prijs": 922,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6544,7 +6510,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 772,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6596,7 +6562,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1375,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6650,7 +6616,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2229,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6704,7 +6670,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1589,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6758,7 +6724,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1500,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6815,8 +6781,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 630,
-        "_addedAt": "2026-12-18"
+        "prijs": 631,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6873,7 +6839,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2179,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6923,7 +6889,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 927,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -6978,7 +6944,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1387,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7029,7 +6995,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 642,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7080,8 +7046,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 907,
-        "_addedAt": "2026-12-18"
+        "prijs": 889,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7127,8 +7093,8 @@ const trips = [
         "maand": "januari",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 518,
-        "_addedAt": "2026-12-18"
+        "prijs": 522,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7179,6 +7145,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 817,
         "_addedAt": "2026-12-18"
+      },
+      {
+        "maand": "maart",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 814,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7234,7 +7207,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 521,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7286,7 +7259,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 970,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7344,7 +7317,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 561,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7407,7 +7380,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 1027,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7465,7 +7438,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 721,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7514,8 +7487,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 965,
-        "_addedAt": "2026-12-18"
+        "prijs": 944,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7573,7 +7546,7 @@ const trips = [
         "duur": 12,
         "airport": "AMS",
         "prijs": 793,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7642,7 +7615,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 2100,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7695,7 +7668,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1072,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7808,7 +7781,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 997,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7832,7 +7805,7 @@ const trips = [
     "audience": "couples",
     "matchReason": "All-inclusive in Sint Willibrordus, Curaçao — met spa & wellness",
     "whyThisTrip": "volledig ontzorgd met all-inclusive — ontdek Sint Willibrordus in Curaçao.",
-    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 8,3.",
+    "tripDesc": "all-inclusive, 4-sterren, beoordeeld met een 8,2.",
     "tags": [
       "allinclusive",
       "4-sterren",
@@ -7845,7 +7818,7 @@ const trips = [
     ],
     "highlights": [
       "4-sterren accommodatie",
-      "Gastwaardering: 8,3",
+      "Gastwaardering: 8,2",
       "All Inclusive",
       "Vlucht inbegrepen",
       "4 buitenzwembad(en)"
@@ -7866,7 +7839,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1110,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7915,7 +7888,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 885,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -7973,7 +7946,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 882,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8036,7 +8009,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 862,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8101,7 +8074,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 877,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8156,7 +8129,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 658,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8209,7 +8182,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 865,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8258,7 +8231,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 801,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "januari",
@@ -8324,7 +8297,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 646,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8374,7 +8347,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 268,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8424,7 +8397,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 429,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8479,73 +8452,11 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 484,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
     "_score": 148
-  },
-  {
-    "id": "corendon-las-olas-lpola",
-    "title": "Zonvakantie hotel La Palma",
-    "destination": "La Palma, Spanje",
-    "hotelName": "Las Olas",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "2u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Breña Baja, Spanje — direct aan zee",
-    "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Logies",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Hotel Las Olas ligt in het rustige kustplaatsje Los Cancajos, een fijne plek om La Palma in alle rust te ontdekken. De ligging is ideaal voor wie houdt van een ontspannen sfeer, met de zee en wandelmogelijkheden in de directe omgeving. Vanuit het hot",
-    "imageUrl": "https://images.corendonresources.com/L1E13835A1W1024H684.jpg?v=251224165403",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "maart",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 611,
-        "_addedAt": "2026-12-05"
-      },
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 610,
-        "_addedAt": "2026-12-07"
-      },
-      {
-        "maand": "september",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 443,
-        "_addedAt": "2026-12-18"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "tripDesc": "in Breña Baja, 4-sterren.",
-    "_score": 143
   },
   {
     "id": "corendon-voi-vila-do-farol-resort-cvvov",
@@ -8607,8 +8518,8 @@ const trips = [
         "maand": "februari",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 955,
-        "_addedAt": "2026-12-18"
+        "prijs": 853,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8666,7 +8577,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 669,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8759,7 +8670,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1195,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8808,7 +8719,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1240,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "maart",
@@ -8863,7 +8774,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1397,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8921,7 +8832,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1177,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -8971,7 +8882,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1050,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9021,7 +8932,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 950,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9072,7 +8983,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1539,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9118,7 +9029,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1313,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9175,7 +9086,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1077,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9226,7 +9137,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1314,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9288,8 +9199,8 @@ const trips = [
         "maand": "januari",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 610,
-        "_addedAt": "2026-12-18"
+        "prijs": 594,
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9340,7 +9251,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1032,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9404,7 +9315,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 955,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9454,7 +9365,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1909,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       },
       {
         "maand": "maart",
@@ -9511,7 +9422,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1334,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9563,7 +9474,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1061,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9621,7 +9532,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 1193,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9671,7 +9582,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1270,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
@@ -9721,7 +9632,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1151,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2026-12-19"
       }
     ],
     "prijsPeilDatum": "december 2026",
