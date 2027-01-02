@@ -1,9 +1,9 @@
 // trips.js — Kiespret dataset
 // Automatisch gegenereerd door feed-parser/build-trips.js
-// Laatste update: 2027-01-01
+// Laatste update: 2027-01-02
 //
 // Handmatige trips (TUI/Sunweb): 0
-// Corendon feed-trips: 157 (gecureerd uit 2623)
+// Corendon feed-trips: 157 (gecureerd uit 2628)
 // Totaal: 157
 //
 // Scope: uitsluitend zonvakanties voor Nederlandse koppels 28–45
@@ -59,7 +59,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -115,7 +115,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 980,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "februari",
@@ -175,7 +175,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 736,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -238,7 +238,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1092,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -306,8 +306,8 @@ const trips = [
         "maand": "maart",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 1156,
-        "_addedAt": "2026-12-25"
+        "prijs": 1148,
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "februari",
@@ -367,7 +367,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -431,7 +431,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1303,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -531,7 +531,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1105,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "juni",
@@ -586,7 +586,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 987,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -644,11 +644,11 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 742,
-        "_addedAt": "2026-12-30"
+        "prijs": 731,
+        "_addedAt": "2027-01-02"
       }
     ],
-    "prijsPeilDatum": "december 2026",
+    "prijsPeilDatum": "januari 2027",
     "tripDesc": "all-inclusive, 5-sterren, gastwaardering 9,7.",
     "_score": 202
   },
@@ -760,7 +760,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 640,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -815,7 +815,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 681,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -868,7 +868,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 482,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -921,8 +921,8 @@ const trips = [
         "maand": "april",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 947,
-        "_addedAt": "2027-01-01"
+        "prijs": 972,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -976,8 +976,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 1009,
-        "_addedAt": "2027-01-01"
+        "prijs": 1045,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1031,6 +1031,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 666,
         "_addedAt": "2027-01-01"
+      },
+      {
+        "maand": "mei",
+        "duur": 4,
+        "airport": "AMS",
+        "prijs": 689,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1084,7 +1091,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 582,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1134,7 +1141,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 754,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -1191,7 +1198,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 550,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "april",
@@ -1259,7 +1266,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 676,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1307,8 +1314,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 596,
-        "_addedAt": "2027-01-01"
+        "prijs": 611,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1359,8 +1366,8 @@ const trips = [
         "maand": "april",
         "duur": 6,
         "airport": "AMS",
-        "prijs": 800,
-        "_addedAt": "2027-01-01"
+        "prijs": 820,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1414,7 +1421,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 532,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1469,7 +1476,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 623,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "februari",
@@ -1538,8 +1545,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 758,
-        "_addedAt": "2027-01-01"
+        "prijs": 772,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1654,7 +1661,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 645,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "februari",
@@ -1722,7 +1729,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 785,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1774,7 +1781,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 723,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1836,7 +1843,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 648,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1889,8 +1896,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 690,
-        "_addedAt": "2027-01-01"
+        "prijs": 722,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1943,7 +1950,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 516,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -1998,7 +2005,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 700,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2049,7 +2056,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 823,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2109,7 +2116,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 498,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2162,7 +2169,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 804,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2213,8 +2220,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 733,
-        "_addedAt": "2027-01-01"
+        "prijs": 756,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2277,7 +2284,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 428,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2390,71 +2397,11 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
     "tripDesc": "in Marmaris-Centrum, all-inclusive, 5-sterren, beoordeeld met een 8,3.",
-    "_score": 187
-  },
-  {
-    "id": "corendon-armonia-holiday-village-boarm",
-    "title": "All-inclusive resort Bodrum",
-    "destination": "Bodrum, Turkije",
-    "hotelName": "Armonia Holiday Village",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "avontuur"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u30",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Turgutreis, Turkije — met privéstrand",
-    "whyThisTrip": "Witte huisjes, het kasteel van Sint-Pieter en strandclubs aan de Egeïsche kust. De chiqueste badplaats van Turkije.",
-    "tags": [
-      "allinclusive",
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: 8,2",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "3 buitenzwembad(en)"
-    ],
-    "description": "Armonia Holiday Village is een fijn 5-sterren vakantiepark voor een ontspannen (familie)vakantie. Je verblijft hier in laagbouw, bestaande uit kleurrijke kamers die modern zijn ingericht en van alle gemakken zijn voorzien. In het hotel kun je heerlij",
-    "imageUrl": "https://images.corendonresources.com/L1E111A1W1024H684.jpg?v=260902131530",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 569,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "mei",
-        "duur": 4,
-        "airport": "AMS",
-        "prijs": 525,
-        "_addedAt": "2027-01-01"
-      }
-    ],
-    "prijsPeilDatum": "januari 2027",
-    "tripDesc": "in Turgutreis, all-inclusive, 5-sterren, beoordeeld met een 8,2.",
     "_score": 187
   },
   {
@@ -2510,7 +2457,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 709,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2564,7 +2511,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 742,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2615,7 +2562,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 452,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2671,7 +2618,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 585,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2723,8 +2670,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 831,
-        "_addedAt": "2027-01-01"
+        "prijs": 863,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2777,7 +2724,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 641,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2826,8 +2773,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 654,
-        "_addedAt": "2027-01-01"
+        "prijs": 670,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2880,7 +2827,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 736,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2935,8 +2882,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 642,
-        "_addedAt": "2027-01-01"
+        "prijs": 670,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -2992,8 +2939,8 @@ const trips = [
         "maand": "april",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 439,
-        "_addedAt": "2027-01-01"
+        "prijs": 451,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3047,7 +2994,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 515,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -3110,7 +3057,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 733,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3162,7 +3109,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 403,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3213,7 +3160,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 679,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3261,71 +3208,12 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 767,
-        "_addedAt": "2027-01-01"
+        "prijs": 751,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
     "_score": 182
-  },
-  {
-    "id": "corendon-ilios-k-village-resort-koilv",
-    "title": "All-inclusive hotel Kos",
-    "destination": "Kos, Griekenland",
-    "hotelName": "Ilios K. Village Resort",
-    "sfeer": [
-      "allinclusive",
-      "comfort",
-      "strand",
-      "rustig",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "All-inclusive",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "All-inclusive in Tigaki, Griekenland — met spa & wellness",
-    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
-    "tags": [
-      "allinclusive",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,1",
-      "All Inclusive",
-      "Vlucht inbegrepen",
-      "Strand op 900m"
-    ],
-    "description": "Het rustig gelegen Ilios K. Village Resort in Tigaki beschikt over ruime kamers die geschikt zijn voor het hele gezin. In het hotel kun je uitgebreid ontspannen aan een van de twee zwembaden. Ook voor de kinderen zijn er twee kinderbaden. Maak gebrui",
-    "imageUrl": "https://images.corendonresources.com/L1E10116A1W1024H684.jpg?v=220521122249",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 497,
-        "_addedAt": "2027-01-01"
-      },
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 309,
-        "_addedAt": "2026-12-24"
-      }
-    ],
-    "prijsPeilDatum": "januari 2027",
-    "tripDesc": "in Tigaki, all-inclusive, 4-sterren, beoordeeld met een 8,1.",
-    "_score": 179
   },
   {
     "id": "corendon-tiara-beach-vatia",
@@ -3371,7 +3259,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 695,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3431,7 +3319,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 821,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -3489,8 +3377,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 733,
-        "_addedAt": "2027-01-01"
+        "prijs": 752,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3541,7 +3429,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 693,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3601,7 +3489,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 820,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -3659,8 +3547,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 481,
-        "_addedAt": "2027-01-01"
+        "prijs": 496,
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -3718,8 +3606,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 870,
-        "_addedAt": "2027-01-01"
+        "prijs": 902,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3771,7 +3659,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 717,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3823,7 +3711,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1028,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3879,8 +3767,8 @@ const trips = [
         "maand": "mei",
         "duur": 4,
         "airport": "AMS",
-        "prijs": 450,
-        "_addedAt": "2027-01-01"
+        "prijs": 460,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -3933,9 +3821,16 @@ const trips = [
         "airport": "AMS",
         "prijs": 763,
         "_addedAt": "2026-12-30"
+      },
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 773,
+        "_addedAt": "2027-01-02"
       }
     ],
-    "prijsPeilDatum": "december 2026",
+    "prijsPeilDatum": "januari 2027",
     "tripDesc": "all-inclusive, 5-sterren.",
     "_score": 175
   },
@@ -3992,7 +3887,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 814,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4099,7 +3994,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 753,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4165,6 +4060,65 @@ const trips = [
     "_score": 174
   },
   {
+    "id": "corendon-ilios-k-village-resort-koilv",
+    "title": "All-inclusive hotel Kos",
+    "destination": "Kos, Griekenland",
+    "hotelName": "Ilios K. Village Resort",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand",
+      "rustig",
+      "resort"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "All-inclusive",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "All-inclusive in Tigaki, Griekenland — met spa & wellness",
+    "whyThisTrip": "Compact eiland waar je alles op de fiets bereikt. Rustige stranden, Griekse taverna's in Kos-stad en de Asclepion-ruïnes.",
+    "tags": [
+      "allinclusive",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,1",
+      "All Inclusive",
+      "Vlucht inbegrepen",
+      "Strand op 900m"
+    ],
+    "description": "Het rustig gelegen Ilios K. Village Resort in Tigaki beschikt over ruime kamers die geschikt zijn voor het hele gezin. In het hotel kun je uitgebreid ontspannen aan een van de twee zwembaden. Ook voor de kinderen zijn er twee kinderbaden. Maak gebrui",
+    "imageUrl": "https://images.corendonresources.com/L1E10116A1W1024H684.jpg?v=220521122249",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 511,
+        "_addedAt": "2027-01-02"
+      },
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "RTM",
+        "prijs": 309,
+        "_addedAt": "2026-12-24"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
+    "tripDesc": "in Tigaki, all-inclusive, 4-sterren, beoordeeld met een 8,1.",
+    "_score": 174
+  },
+  {
     "id": "corendon-meropi-aparthotel-krmep",
     "title": "All-inclusive hotel Kreta",
     "destination": "Kreta, Griekenland",
@@ -4208,7 +4162,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 651,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "juli",
@@ -4295,8 +4249,8 @@ const trips = [
         "maand": "februari",
         "duur": 5,
         "airport": "AMS",
-        "prijs": 921,
-        "_addedAt": "2027-01-01"
+        "prijs": 943,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4360,7 +4314,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 687,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4405,78 +4359,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 420,
-        "_addedAt": "2027-01-01"
-      }
-    ],
-    "prijsPeilDatum": "januari 2027",
-    "_score": 172
-  },
-  {
-    "id": "corendon-elia-boutique-hotel-by-s-resorts-krebo",
-    "title": "Zonvakantie hotel Kreta",
-    "destination": "Kreta, Griekenland",
-    "hotelName": "Elia Boutique Hotel by S Resorts",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Anissaras, Griekenland — 9,4/10 reviews",
-    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
-    "tripDesc": "in Anissaras, met ontbijt, 4-sterren, gastwaardering 9,4.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,4",
-      "Logies en ontbijt",
-      "Vlucht inbegrepen",
-      "Strand op 700m"
-    ],
-    "description": "Elia Boutique Hotel by S Resorts is een charmant boetiekhotel aan de noordkust van Kreta, vlak bij het rustige strand van Anissaras. Hier combineer je moderne elegantie met de authentieke charme van het eiland. Het hotel ademt rust en biedt een intie",
-    "imageUrl": "https://images.corendonresources.com/L1E13477A1W1024H684.jpg?v=260115171335",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 371,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "juli",
-        "duur": 3,
-        "airport": "AMS",
-        "prijs": 382,
-        "_addedAt": "2027-01-01"
-      },
-      {
-        "maand": "juli",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 138,
-        "_addedAt": "2026-12-22"
-      },
-      {
-        "maand": "juni",
-        "duur": 3,
-        "airport": "RTM",
-        "prijs": 295,
-        "_addedAt": "2026-12-24"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4541,7 +4424,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1008,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4606,7 +4489,7 @@ const trips = [
         "duur": 4,
         "airport": "AMS",
         "prijs": 435,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4666,6 +4549,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 687,
         "_addedAt": "2027-01-01"
+      },
+      {
+        "maand": "juli",
+        "duur": 5,
+        "airport": "AMS",
+        "prijs": 704,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4716,7 +4606,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 929,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4767,7 +4657,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 624,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4819,7 +4709,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 649,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4871,7 +4761,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 791,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -4928,12 +4818,64 @@ const trips = [
         "maand": "maart",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 732,
-        "_addedAt": "2027-01-01"
+        "prijs": 729,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
     "tripDesc": "in Jandia, all-inclusive, 4-sterren, beoordeeld met een 7,7.",
+    "_score": 170
+  },
+  {
+    "id": "corendon-sunis-efes-royal-palace-kuefe",
+    "title": "Ultra all-inclusive resort Ozdere",
+    "destination": "Ozdere, Turkije",
+    "hotelName": "Sunis Efes Royal Palace",
+    "sfeer": [
+      "allinclusive",
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ultra all-inclusive",
+    "vluchtduur": "3u30",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Ultra all-inclusive in Ozdere, Turkije — met privéstrand",
+    "whyThisTrip": "Breed zandstrand, warmwaterbronnen en fruitboomgaarden. Onbekend Turks kustplaatsje voor rust.",
+    "tripDesc": "all-inclusive, 5-sterren.",
+    "tags": [
+      "allinclusive",
+      "ultra-allinclusive",
+      "5-sterren",
+      "luxe",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "5-sterren accommodatie",
+      "Gastwaardering: N.A.",
+      "Ultra All Inclusive",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Sunis Efes Royal Palace is een prachtig vakantiecomplex, ligt direct aan het strand en is uitermate geschikt voor families met kinderen en koppels. Er is voldoende te beleven, zoals een miniclub voor kinderen, een Spa Center, diverse restaurants, een",
+    "imageUrl": "https://images.corendonresources.com/L1E4856A1W1024H684.jpg?v=260224140611",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "oktober",
+        "duur": 7,
+        "airport": "EIN",
+        "prijs": 841,
+        "_addedAt": "2027-01-02"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
     "_score": 170
   },
   {
@@ -4980,8 +4922,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 721,
-        "_addedAt": "2027-01-01"
+        "prijs": 743,
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "oktober",
@@ -5041,7 +4983,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 910,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5088,7 +5030,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 772,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5138,14 +5080,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 559,
-        "_addedAt": "2027-01-01"
-      },
-      {
-        "maand": "mei",
-        "duur": 3,
-        "airport": "AMS",
-        "prijs": 467,
-        "_addedAt": "2026-12-18"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "juli",
@@ -5171,6 +5106,291 @@ const trips = [
     ],
     "prijsPeilDatum": "januari 2027",
     "_score": 167
+  },
+  {
+    "id": "corendon-porto-plakias-krpop",
+    "title": "Zonvakantie hotel Kreta",
+    "destination": "Kreta, Griekenland",
+    "hotelName": "Porto Plakias",
+    "sfeer": [
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Ontbijt",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Plakias, Griekenland — met rooftop",
+    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
+    "tripDesc": "in Plakias, met ontbijt, 4-sterren, gastwaardering 9,0.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 9,0",
+      "Logies en ontbijt",
+      "Vlucht inbegrepen",
+      "Strand op 150m"
+    ],
+    "description": "Porto Plakias, een kleinschalig 4-sterren hotel met een perfecte locatie middenin een prachtige natuurlijke omgeving, omringd door bergdorpjes en archeologische bezienswaardigheden. Ontdek het zelf met je huurauto en geniet van al het moois in het zu",
+    "imageUrl": "https://images.corendonresources.com/L1E4439A1W1024H684.jpg?v=261125150908",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "augustus",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 273,
+        "_addedAt": "2026-12-22"
+      },
+      {
+        "maand": "april",
+        "duur": 4,
+        "airport": "RTM",
+        "prijs": 243,
+        "_addedAt": "2026-12-23"
+      },
+      {
+        "maand": "juli",
+        "duur": 3,
+        "airport": "EIN",
+        "prijs": 247,
+        "_addedAt": "2026-12-24"
+      },
+      {
+        "maand": "april",
+        "duur": 3,
+        "airport": "MST",
+        "prijs": 307,
+        "_addedAt": "2027-01-02"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
+    "_score": 166
+  },
+  {
+    "id": "corendon-palatia-village-krplt",
+    "title": "Zonvakantie appartement Kreta",
+    "destination": "Kreta, Griekenland",
+    "hotelName": "Palatia Village",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "rustig"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Chersonissos, Griekenland — 8,8/10 reviews",
+    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
+    "tripDesc": "in Chersonissos, 4-sterren, gastwaardering 8,8.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,8",
+      "Logies",
+      "Vlucht inbegrepen",
+      "Strand op 500m"
+    ],
+    "description": "Het Palatia Village is als een typisch Grieks dorpje gebouwd en geeft je een echt vakantiegevoel. Het complex heeft een rustige ligging en wordt omgeven door een prachtige groene natuur. Het centrum van Chersonissos en het strand liggen op loopafstan",
+    "imageUrl": "https://images.corendonresources.com/L1E8588A1W1024H684.jpg?v=220521132709",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "juli",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 279,
+        "_addedAt": "2026-12-22"
+      },
+      {
+        "maand": "mei",
+        "duur": 5,
+        "airport": "RTM",
+        "prijs": 228,
+        "_addedAt": "2026-12-23"
+      },
+      {
+        "maand": "mei",
+        "duur": 3,
+        "airport": "RTM",
+        "prijs": 234,
+        "_addedAt": "2026-12-24"
+      },
+      {
+        "maand": "juli",
+        "duur": 3,
+        "airport": "AMS",
+        "prijs": 330,
+        "_addedAt": "2027-01-02"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
+    "_score": 166
+  },
+  {
+    "id": "corendon-fly-go-pearl-beach-krprlf",
+    "title": "Halfpension hotel Kreta",
+    "destination": "Kreta, Griekenland",
+    "hotelName": "Fly & Go Pearl Beach",
+    "sfeer": [
+      "comfort",
+      "strand"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Halfpension",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Halfpension in Rethymnon, Griekenland — met privéstrand",
+    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
+    "tripDesc": "in Rethymnon, halfpension, 4-sterren, gastwaardering 8,8.",
+    "tags": [
+      "halfpension",
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "entertainment",
+      "centraal",
+      "snorkelen",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,8",
+      "Halfpension",
+      "Vlucht inbegrepen"
+    ],
+    "description": "Waarom een Fly & Go vakantie? * Gemak voorop: pakketreis met vlucht + deze accommodatie + huurauto * De verzekering voor je auto is geregeld * Vrijheid en avontuur: ontdek in je eigen tempo je vakantiebestemming Alvast sfeer proeven? Lees snel onze i",
+    "imageUrl": "https://images.corendonresources.com/L1E11959A5W0H0.jpg?v=261130112541",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "juli",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 336,
+        "_addedAt": "2026-12-22"
+      },
+      {
+        "maand": "juli",
+        "duur": 7,
+        "airport": "RTM",
+        "prijs": 478,
+        "_addedAt": "2026-12-24"
+      },
+      {
+        "maand": "mei",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 526,
+        "_addedAt": "2026-12-29"
+      },
+      {
+        "maand": "april",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 493,
+        "_addedAt": "2027-01-02"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
+    "_score": 166
+  },
+  {
+    "id": "corendon-kristi-appartementen-krkrs",
+    "title": "Zonvakantie appartement Kreta",
+    "destination": "Kreta, Griekenland",
+    "hotelName": "Kristi Appartementen",
+    "sfeer": [
+      "comfort",
+      "strand",
+      "avontuur"
+    ],
+    "aanbieder": "Corendon",
+    "boardType": "Logies",
+    "vluchtduur": "3u",
+    "adultsOnly": false,
+    "audience": "couples",
+    "matchReason": "Zonvakantie in Koutouloufari, Griekenland — 8,8/10 reviews",
+    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
+    "tripDesc": "in Koutouloufari, 4-sterren, gastwaardering 8,8.",
+    "tags": [
+      "4-sterren",
+      "strand",
+      "pool",
+      "wellness",
+      "fitness",
+      "centraal",
+      "wifi"
+    ],
+    "highlights": [
+      "4-sterren accommodatie",
+      "Gastwaardering: 8,8",
+      "Logies",
+      "Vlucht inbegrepen",
+      "Strand op 800m"
+    ],
+    "description": "Welkom bij Kristi Appartementen, een gezellig appartementencomplex in Koutouloufari op Kreta, gerund door de gastvrije familie Latsoudi. Gunstig gelegen op slechts 1 kilometer van het populaire Star Beach en op 800 meter van Chersonissos, biedt het a",
+    "imageUrl": "https://images.corendonresources.com/L1E11755A1W1024H684.jpg?v=240322104951",
+    "affiliatePartner": "Corendon",
+    "variants": [
+      {
+        "maand": "augustus",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 138,
+        "_addedAt": "2026-12-22"
+      },
+      {
+        "maand": "juni",
+        "duur": 4,
+        "airport": "RTM",
+        "prijs": 214,
+        "_addedAt": "2026-12-23"
+      },
+      {
+        "maand": "mei",
+        "duur": 3,
+        "airport": "RTM",
+        "prijs": 208,
+        "_addedAt": "2026-12-24"
+      },
+      {
+        "maand": "juli",
+        "duur": 3,
+        "airport": "AMS",
+        "prijs": 304,
+        "_addedAt": "2026-12-30"
+      },
+      {
+        "maand": "april",
+        "duur": 3,
+        "airport": "MST",
+        "prijs": 242,
+        "_addedAt": "2027-01-02"
+      }
+    ],
+    "prijsPeilDatum": "januari 2027",
+    "_score": 166
   },
   {
     "id": "corendon-fly-go-kristi-appartementen-krkrsf",
@@ -5257,7 +5477,7 @@ const trips = [
         "duur": 7,
         "airport": "MST",
         "prijs": 416,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5310,7 +5530,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1460,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5360,8 +5580,8 @@ const trips = [
         "maand": "maart",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 957,
-        "_addedAt": "2027-01-01"
+        "prijs": 961,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5412,8 +5632,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 749,
-        "_addedAt": "2027-01-01"
+        "prijs": 775,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5467,7 +5687,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2229,
-        "_addedAt": "2026-12-31"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "maart",
@@ -5519,7 +5739,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 821,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -5580,7 +5800,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1589,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5634,7 +5854,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1490,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5684,7 +5904,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 518,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "april",
@@ -5742,7 +5962,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 622,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5800,7 +6020,7 @@ const trips = [
         "duur": 11,
         "airport": "AMS",
         "prijs": 737,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5857,7 +6077,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 2179,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5906,8 +6126,8 @@ const trips = [
         "maand": "mei",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 927,
-        "_addedAt": "2027-01-01"
+        "prijs": 946,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -5962,7 +6182,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1377,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6020,7 +6240,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 639,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6116,7 +6336,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 628,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6220,161 +6440,12 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 802,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
     "tripDesc": "in Costa Calma, halfpension, 4-sterren, gastwaardering 8,5.",
     "_score": 162
-  },
-  {
-    "id": "corendon-fly-go-explore-elia-boutique-hotel-kreboy",
-    "title": "Zonvakantie hotel Kreta",
-    "destination": "Kreta, Griekenland",
-    "hotelName": "Fly & Go Explore Elia Boutique Hotel",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig",
-      "resort"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Ontbijt",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Zonvakantie in Anissaras, Griekenland — 9,4/10 reviews",
-    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
-    "tripDesc": "in Anissaras, met ontbijt, 4-sterren, gastwaardering 9,4.",
-    "tags": [
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 9,4",
-      "Logies en ontbijt",
-      "Vlucht inbegrepen",
-      "Strand op 700m"
-    ],
-    "description": "Elia Boutique Hotel by S Resorts is een charmant boetiekhotel aan de noordkust van Kreta, vlak bij het rustige strand van Anissaras. Hier combineer je moderne elegantie met de authentieke charme van het eiland. Het hotel ademt rust en biedt een intie",
-    "imageUrl": "https://images.corendonresources.com/L1E14539A5W0H0.jpg?v=260929131652",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 859,
-        "_addedAt": "2026-12-27"
-      },
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "MST",
-        "prijs": 844,
-        "_addedAt": "2027-01-01"
-      },
-      {
-        "maand": "augustus",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 717,
-        "_addedAt": "2026-12-22"
-      },
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 746,
-        "_addedAt": "2026-12-24"
-      }
-    ],
-    "prijsPeilDatum": "januari 2027",
-    "_score": 162
-  },
-  {
-    "id": "corendon-fly-go-pearl-beach-krprlf",
-    "title": "Halfpension hotel Kreta",
-    "destination": "Kreta, Griekenland",
-    "hotelName": "Fly & Go Pearl Beach",
-    "sfeer": [
-      "comfort",
-      "strand"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Halfpension",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Halfpension in Rethymnon, Griekenland — met privéstrand",
-    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
-    "tripDesc": "in Rethymnon, halfpension, 4-sterren, gastwaardering 8,8.",
-    "tags": [
-      "halfpension",
-      "4-sterren",
-      "strand",
-      "pool",
-      "wellness",
-      "fitness",
-      "entertainment",
-      "centraal",
-      "snorkelen",
-      "wifi"
-    ],
-    "highlights": [
-      "4-sterren accommodatie",
-      "Gastwaardering: 8,8",
-      "Halfpension",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Waarom een Fly & Go vakantie? * Gemak voorop: pakketreis met vlucht + deze accommodatie + huurauto * De verzekering voor je auto is geregeld * Vrijheid en avontuur: ontdek in je eigen tempo je vakantiebestemming Alvast sfeer proeven? Lees snel onze i",
-    "imageUrl": "https://images.corendonresources.com/L1E11959A5W0H0.jpg?v=261130112541",
-    "affiliatePartner": "Corendon",
-    "variants": [
-      {
-        "maand": "oktober",
-        "duur": 7,
-        "airport": "EIN",
-        "prijs": 536,
-        "_addedAt": "2026-12-18"
-      },
-      {
-        "maand": "juli",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 336,
-        "_addedAt": "2026-12-22"
-      },
-      {
-        "maand": "juli",
-        "duur": 7,
-        "airport": "RTM",
-        "prijs": 478,
-        "_addedAt": "2026-12-24"
-      },
-      {
-        "maand": "mei",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 526,
-        "_addedAt": "2026-12-29"
-      },
-      {
-        "maand": "april",
-        "duur": 7,
-        "airport": "AMS",
-        "prijs": 456,
-        "_addedAt": "2027-01-01"
-      }
-    ],
-    "prijsPeilDatum": "januari 2027",
-    "_score": 161
   },
   {
     "id": "corendon-sunrise-resort-hotel-lesuh",
@@ -6433,7 +6504,7 @@ const trips = [
         "duur": 3,
         "airport": "AMS",
         "prijs": 372,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6484,8 +6555,8 @@ const trips = [
         "maand": "juni",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 948,
-        "_addedAt": "2027-01-01"
+        "prijs": 973,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6536,7 +6607,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 540,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "oktober",
@@ -6613,7 +6684,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1021,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6664,7 +6735,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 701,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "oktober",
@@ -6727,8 +6798,8 @@ const trips = [
         "maand": "juli",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 983,
-        "_addedAt": "2027-01-01"
+        "prijs": 953,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6783,7 +6854,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 2102,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6836,7 +6907,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1012,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -6890,7 +6961,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1944,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7070,8 +7141,8 @@ const trips = [
         "maand": "oktober",
         "duur": 3,
         "airport": "AMS",
-        "prijs": 357,
-        "_addedAt": "2027-01-01"
+        "prijs": 372,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7120,7 +7191,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 857,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7228,7 +7299,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 789,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "januari",
@@ -7291,7 +7362,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 830,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7349,7 +7420,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 879,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7397,7 +7468,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 644,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "juni",
@@ -7471,7 +7542,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 947,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7530,6 +7601,13 @@ const trips = [
         "airport": "AMS",
         "prijs": 658,
         "_addedAt": "2027-01-01"
+      },
+      {
+        "maand": "juli",
+        "duur": 7,
+        "airport": "AMS",
+        "prijs": 649,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7584,7 +7662,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 463,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7641,7 +7719,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 249,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7698,7 +7776,7 @@ const trips = [
         "duur": 7,
         "airport": "RTM",
         "prijs": 429,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -7776,58 +7854,17 @@ const trips = [
         "airport": "EIN",
         "prijs": 337,
         "_addedAt": "2026-12-30"
-      }
-    ],
-    "prijsPeilDatum": "december 2026",
-    "_score": 148
-  },
-  {
-    "id": "corendon-blue-hills-villas-krbhv",
-    "title": "Luxe villa Kreta",
-    "destination": "Kreta, Griekenland",
-    "hotelName": "Blue Hills Villas",
-    "sfeer": [
-      "comfort",
-      "strand",
-      "rustig"
-    ],
-    "aanbieder": "Corendon",
-    "boardType": "Logies",
-    "vluchtduur": "3u",
-    "adultsOnly": false,
-    "audience": "couples",
-    "matchReason": "Luxe verblijf in Agia Pelagia, Griekenland — 5 sterren",
-    "whyThisTrip": "Elafonissi, Balos Beach en bergdorpjes in de White Mountains. Het grootste Griekse eiland combineert strand met Venetiaanse haventjes en Kretenzische keuken.",
-    "tripDesc": "in Agia Pelagia, 5-sterren.",
-    "tags": [
-      "5-sterren",
-      "luxe",
-      "strand",
-      "pool",
-      "wellness",
-      "centraal",
-      "wifi"
-    ],
-    "highlights": [
-      "5-sterren accommodatie",
-      "Gastwaardering: N.A.",
-      "Logies",
-      "Vlucht inbegrepen"
-    ],
-    "description": "Blue Hills Villas biedt een rustige en stijlvolle setting in het groene landschap van Ammoudi en Lygaria, op korte afstand van Agia Pelagia. Je verblijft in een moderne villa met veel privacy, ruime woonkamers, volledig uitgeruste keukens en een eige",
-    "imageUrl": "https://images.corendonresources.com/L1E13704A1W1024H684.jpg?v=251120095759",
-    "affiliatePartner": "Corendon",
-    "variants": [
+      },
       {
-        "maand": "oktober",
-        "duur": 8,
-        "airport": "EIN",
-        "prijs": 1566,
-        "_addedAt": "2027-01-01"
+        "maand": "januari",
+        "duur": 2,
+        "airport": "RTM",
+        "prijs": 348,
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
-    "_score": 145
+    "_score": 148
   },
   {
     "id": "corendon-la-palma-princess-lppri",
@@ -7846,11 +7883,10 @@ const trips = [
     "vluchtduur": "2u30",
     "adultsOnly": false,
     "audience": "couples",
-    "matchReason": "Halfpension in Fuencaliente, Spanje — direct aan zee",
+    "matchReason": "Zonvakantie in Fuencaliente, Spanje — direct aan zee",
     "whyThisTrip": "Sterrenwacht op de Roque, laurierbossen en wandelroutes door vulkaankraters. Het groenste Canarische eiland.",
-    "tripDesc": "in Fuencaliente, halfpension, 4-sterren.",
+    "tripDesc": "in Fuencaliente, met ontbijt, 4-sterren.",
     "tags": [
-      "halfpension",
       "4-sterren",
       "strand",
       "pool",
@@ -7863,7 +7899,7 @@ const trips = [
     "highlights": [
       "4-sterren accommodatie",
       "Gastwaardering: N.A.",
-      "Halfpension",
+      "Logies en ontbijt",
       "Vlucht inbegrepen",
       "6 buitenzwembad(en)"
     ],
@@ -7875,8 +7911,8 @@ const trips = [
         "maand": "april",
         "duur": 7,
         "airport": "AMS",
-        "prijs": 615,
-        "_addedAt": "2026-12-31"
+        "prijs": 725,
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "mei",
@@ -7931,7 +7967,7 @@ const trips = [
         "duur": 7,
         "airport": "EIN",
         "prijs": 589,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       },
       {
         "maand": "juni",
@@ -7984,7 +8020,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1195,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8040,7 +8076,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1242,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8102,7 +8138,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1400,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8160,7 +8196,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1179,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8210,7 +8246,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1050,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8260,7 +8296,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 950,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8318,7 +8354,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1533,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8364,7 +8400,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1313,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8421,7 +8457,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1079,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8472,7 +8508,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1316,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8535,7 +8571,7 @@ const trips = [
         "duur": 5,
         "airport": "AMS",
         "prijs": 635,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8586,7 +8622,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1032,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8643,7 +8679,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1909,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8693,7 +8729,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1334,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8745,7 +8781,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1063,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8802,7 +8838,7 @@ const trips = [
         "duur": 8,
         "airport": "AMS",
         "prijs": 1276,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8852,7 +8888,7 @@ const trips = [
         "duur": 6,
         "airport": "AMS",
         "prijs": 1151,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
@@ -8907,7 +8943,7 @@ const trips = [
         "duur": 7,
         "airport": "AMS",
         "prijs": 1019,
-        "_addedAt": "2027-01-01"
+        "_addedAt": "2027-01-02"
       }
     ],
     "prijsPeilDatum": "januari 2027",
